@@ -3,7 +3,7 @@
 
 In this document, you can find the parts to translated docs, the status of the translation and the relevant links for Malay language.
 
-**Start date**: 03th August 2022
+**Start date**: 03th August 2022<br>
 **Estimated end date**: 
 
 Source: https://docs.osmosis.zone/

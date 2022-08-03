@@ -15,7 +15,7 @@ Source: https://docs.osmosis.zone/
 | [Introduction](https://docs.osmosis.zone/overview/)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pengenalan)     |
 | [OSMO ](https://docs.osmosis.zone/overview/osmo.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/OSMO)     |
 | [Glossary](https://docs.osmosis.zone/overview/terminology.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Glosari)     |
-| [Governance](https://docs.osmosis.zone/overview/governance.html#voting)     | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Governan)    |
+| [Governance](https://docs.osmosis.zone/overview/governance.html#voting)     | Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Governan)    |
 | [Osmosis AMM App ](https://docs.osmosis.zone/overview/osmosis-app/#open-the-app)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Aplikasi-AMM-Osmosis)     |
 | [Wallets](https://docs.osmosis.zone/overview/wallets/keplr/install-keplr.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Dompet-dompet)     |
 | [Develop > Chain Development](https://docs.osmosis.zone/developing/)     | Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan---Pembangunan-rantaian)    |

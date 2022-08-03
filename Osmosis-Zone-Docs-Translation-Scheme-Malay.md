@@ -10,7 +10,7 @@ Source: https://docs.osmosis.zone/
 
 | Chapter | Status | Translated Doc Link |
 | -------- | -------- | -------- |
-| [History of Changes](https://docs.osmosis.zone/history-and-changes.html)     | Not Done     | [Link ](https://hackmd.io/@jyeAs_6oRjeDk2Mx5CZyBw/HyUaET0i5)    |
+| [History of Changes](https://docs.osmosis.zone/history-and-changes.html)     | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Sejarah-Perubahan)    |
 | [Awesome Osmosis ](https://docs.osmosis.zone/awesome/)   | Not Done     | [Link ](https://hackmd.io/@jyeAs_6oRjeDk2Mx5CZyBw/r1vf9iDD5)    |
 | [Introduction](https://docs.osmosis.zone/overview/)     | Not Done     | [Link](https://hackmd.io/@jyeAs_6oRjeDk2Mx5CZyBw/BJNgB0k85/edit)     |
 | [OSMO ](https://docs.osmosis.zone/overview/osmo.html)    | Not Done     | [Link](https://hackmd.io/@jyeAs_6oRjeDk2Mx5CZyBw/BJNgB0k85/edit)     |

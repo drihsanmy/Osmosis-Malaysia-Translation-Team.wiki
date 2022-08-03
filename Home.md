@@ -1,5 +1,5 @@
 # Osmosis Zone Docs Translation Scheme
-###### tags: `osmosistr`
+###### tags: `osmosismy`
 
 In this document, you can find the parts to translated docs, the status of the translation and the relevant links for Malay language.
 

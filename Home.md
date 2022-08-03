@@ -13,7 +13,7 @@ Source: https://docs.osmosis.zone/
 | [History of Changes](https://docs.osmosis.zone/history-and-changes.html)     | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Sejarah-Perubahan)    |
 | [Awesome Osmosis ](https://docs.osmosis.zone/awesome/)   | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Osmosis-yang-Hebat)    |
 | [Introduction](https://docs.osmosis.zone/overview/)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pengenalan)     |
-| [OSMO ](https://docs.osmosis.zone/overview/osmo.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/OSMO)     |
+| [OSMO ](https://docs.osmosis.zone/overview/osmo.html)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/OSMO)     |
 | [Glossary](https://docs.osmosis.zone/overview/terminology.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Glosari)     |
 | [Governance](https://docs.osmosis.zone/overview/governance.html#voting)     | Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Governan)    |
 | [Osmosis AMM App ](https://docs.osmosis.zone/overview/osmosis-app/#open-the-app)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Aplikasi-AMM-Osmosis)     |

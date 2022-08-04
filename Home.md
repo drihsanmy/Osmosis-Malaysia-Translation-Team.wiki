@@ -34,7 +34,7 @@ Source: https://docs.osmosis.zone/
 | [~~Developer Home > Osmosis Web Interface~~](https://docs.osmosis.zone/developing/web-dev-guide.html#install-global-dependencies)    | REMOVED     | -|
 | [Infrastructure ](https://docs.osmosis.zone/infra/)    | Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Infrastruktur)  |
 | [Validating ](https://docs.osmosis.zone/validators/)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan)     |
-| [Validating Home > Validating On Testnet](https://docs.osmosis.zone/validators/validating-testnet.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Testnet)     |
+| [Validating Home > Validating On Testnet](https://docs.osmosis.zone/validators/validating-testnet.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Testnet)     |
 | [Validating Home > Validating On Mainnet ](https://docs.osmosis.zone/validators/validating-mainnet.html#synced-node)   | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Mengesahkan-Mengesahkan-di-Mainnet)     |
 | [Integrate Home ](https://docs.osmosis.zone/integrate/)    | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi)    |
 | [Integrate Home > Token Listings](https://docs.osmosis.zone/integrate/token-listings.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Penyenaraian-Token)     |

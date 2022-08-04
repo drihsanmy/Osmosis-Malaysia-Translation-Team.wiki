@@ -1,7 +1,9 @@
 # Osmosis Zone Docs Translation Scheme
 ###### tags: `osmosismy`
 
-In this document, you can find the parts to translated docs, the status of the translation and the relevant links for the Malay language.
+This wiki was initiated by [KingCrypto](https://web.kingcrypto.one/p/about-me.html) from [Osmosis Malaysia](https://osmosismalaysia.com/), [Sekolah Kripto.](https://info.sekolahkripto.org/p/about-us.html)<br>
+In this document, you can find the parts to translated docs, the status of the translation and the relevant links for the Malay language.<br>
+Credit to the Osmosis Turkish team for the translation [template.](https://hackmd.io/HZivwwNGRS2vCR21_-zYFA)
 
 **Start date**: 03th August 2022<br>
 **Estimated end date**: 
@@ -37,7 +39,7 @@ Source: https://docs.osmosis.zone/
 | [Validating Home > Validating On Mainnet ](https://docs.osmosis.zone/validators/validating-mainnet.html#synced-node)   | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Mengesahkan-Mengesahkan-di-Mainnet)     |
 | [Integrate Home ](https://docs.osmosis.zone/integrate/)    | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi)    |
 | [Integrate Home > Token Listings](https://docs.osmosis.zone/integrate/token-listings.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Penyenaraian-Token)     |
-| [Integrate Home > Airdrop Guide](https://docs.osmosis.zone/integrate/airdrops.html)   | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Panduan-Airdrop)     |
+| [Integrate Home > Airdrop Guide](https://docs.osmosis.zone/integrate/airdrops.html)   | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Panduan-Airdrop)     |
 | [Integrate Home > Registration](https://docs.osmosis.zone/integrate/registration.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Pendaftaran)     |
 | [Integrate Home > Liquidity](https://docs.osmosis.zone/integrate/liquidity.html)     | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Kecairan)    |
 | [Integrate Home > Liquidity Mining Incentives](https://docs.osmosis.zone/integrate/incentives.html#external-incentives)   | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Insentif-Pelombong-Kecairan)    |

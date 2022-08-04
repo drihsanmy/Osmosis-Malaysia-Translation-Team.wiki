@@ -14,19 +14,37 @@ Rangkaian | Mainnet | Testnet
 ID rantai | osmosis-1 | osmo-test-4
 Titik akhir GRPC | grpc.osmosis.zone | grpc-test.osmosis.zone
 Titik akhir RPC | rpc.osmosis.zon | rpc-test.osmosis.zone
-Dokumen RPC | Sombong (membuka tetingkap baharu) | Sombong (membuka tetingkap baharu)
+Dokumen RPC | [Swagger](https://rpc-docs.osmosis.zone/)  |[Swagger](https://rpc-docs.osmosis.zone/)
 Titik akhir LCD | lcd.osmosis.zone | lcd-test.osmosis.zone
-Dokumen LCD | Sombong (membuka tetingkap baharu) | Sombong (membuka tetingkap baharu)
-Keran | Saya harap 🤑 | faucet.osmosis.zone (membuka tetingkap baharu)
+Dokumen LCD | [Swagger](https://lcd.osmosis.zone/swagger/)  | [Swagger](https://lcd.osmosis.zone/swagger/)
+Keran | Saya harap 🤑 | [faucet.osmosis.zone](https://faucet.osmosis.zone/)
 
-<h3 id="rpc-uri-over-http-example" style="font-weight: 700; line-height: 1.25; color: var(--primary-color); letter-spacing: -0.6px; font-size: 1.25rem; margin-top: -5rem; padding-top: 6.5rem; margin-bottom: 1rem;"><a href="https://docs-osmosis-zone.translate.goog/developing/network/public-endpoints.html?_x_tr_sl=auto&amp;_x_tr_tl=ms&amp;_x_tr_hl=en-US&amp;_x_tr_pto=wapp#rpc-uri-over-http-example" class="header-anchor" style="font-weight: 500; text-decoration: none; color: rgb(50, 45, 194); font-size: 0.85em; float: left; margin-left: -0.87em; padding-right: 0px; margin-top: 0.125em; opacity: 1; font-family: &quot;Gotham A&quot;, &quot;Gotham B&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Fira Sans&quot;, &quot;Droid Sans&quot;, &quot;Helvetica Neue&quot;, &quot;Noto Sans KR&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: -0.6px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px;"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">#</font></font></a><font style="color: rgb(0, 0, 0); font-family: &quot;Gotham A&quot;, &quot;Gotham B&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Fira Sans&quot;, &quot;Droid Sans&quot;, &quot;Helvetica Neue&quot;, &quot;Noto Sans KR&quot;, sans-serif; font-size: 20px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: -0.6px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; vertical-align: inherit;"><br class="Apple-interchange-newline">Titik akhir rasmi
-Mainnet	Testnet
-Rangkaian	Mainnet	Testnet
-ID rantai	osmosis-1	osmo-test-4
-Titik akhir GRPC	grpc.osmosis.zone	grpc-test.osmosis.zone
-Titik akhir RPC	rpc.osmosis.zon	rpc-test.osmosis.zone
-Dokumen RPC	[Sombong (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://rpc-docs.osmosis.zone/)	[Sombong (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://rpc-docs.osmosis.zone/)
-Titik akhir LCD	lcd.osmosis.zone	lcd-test.osmosis.zone
-Dokumen LCD	[Sombong (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://lcd.osmosis.zone/swagger/)	[Sombong (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://lcd-test.osmosis.zone/swagger/)
-Keran	Saya harap 🤑	[faucet.osmosis.zone ](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://faucet.osmosis.zone/)
-[#](https://docs-osmosis-zone.translate.goog/developing/network/public-endpoints.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#rpc-uri-over-http-example)
+**URI RPC melalui Contoh HTTP**
+```sh
+curl https://rpc.osmosis.zone/abci_info?
+```
+atau hanya buka url [url](https://rpc.osmosis.zone/abci_info?)  pada pelayar anda
+
+
+**#JSON-RPC 2.0 melalui Contoh HTTP**
+
+```sh
+curl --header "Content-Type: application/json" --request POST --data '{"method": "block", "params": ["4261881"], "id": 1}' https://rpc.osmosis.zone:443
+```
+
+**#URI LCD melalui contoh HTTP**
+```
+curl -X GET "https://lcd.osmosis.zone/osmosis/gamm/v1beta1/pools" -H "accept: application/json"
+```
+
+atau hanya buka [url](https://lcd.osmosis.zone/osmosis/gamm/v1beta1/pools) ini pada pelayar anda.
+
+**[#](https://docs-osmosis-zone.translate.goog/developing/network/public-endpoints.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#json-rpc-2-0-over-http-example)Pendaftaran Rantaian**<br>
+Repo ini mengandungi chain.json dan assetlist.json untuk beberapa rantai berasaskan kosmos-sdk. A chain.json mengandungi data yang memudahkan anda untuk mula berinteraksi dengan nod.
+
+[Pendaftaran Rantaian](https://github.com/cosmos/chain-registry) :https://github.com/cosmos/chain-registry
+
+**PETUA**
+Adakah anda tahu terdapat juga pakej NPM yang mengambil data pendaftaran rantaian?
+Ketahui lebih lanjut : [https://www.npmjs.com/package/chain-registry ](https://www.npmjs.com/package/chain-registry )
+

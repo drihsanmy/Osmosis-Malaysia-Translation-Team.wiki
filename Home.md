@@ -28,7 +28,7 @@ Source: https://docs.osmosis.zone/
 | [~~Develop > OSMOSIS DAEMON~~](https://docs.osmosis.zone/developing/cli/install.html)      | REMOVED          | -     |
 | [~~Develop > MODULES~~ ](https://docs.osmosis.zone/developing/modules/)     | REMOVED          | -     |
 | [Develop > RELAYING ](https://docs.osmosis.zone/developing/relaying/#ibc-channels-for-osmosis)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:--Penyampaian)     |
-| [Develop > Asset Info](https://docs.osmosis.zone/developing/assets/asset-info.html)     | Not Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Info-Aset)     |
+| [Develop > Asset Info](https://docs.osmosis.zone/developing/assets/asset-info.html)     | Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Info-Aset)     |
 | [Develop > Basic Key Management](https://docs.osmosis.zone/developing/keys/keys-cli.html#create-a-new-key)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Asas-Pengurusan-Kunci)     |
 | [Develop > Guides](https://docs.osmosis.zone/developing/structure/transaction.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Panduan)     |
 | [Develop > Performance & Profiling](https://docs.osmosis.zone/developing/performance/main.html#profiling-with-pprof) | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Prestasi-dan-Pemprofilan)     |

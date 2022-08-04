@@ -21,7 +21,7 @@ Source: https://docs.osmosis.zone/
 | [Osmosis AMM App ](https://docs.osmosis.zone/overview/osmosis-app/#open-the-app)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Aplikasi-AMM-Osmosis)     |
 | [Wallets](https://docs.osmosis.zone/overview/wallets/keplr/install-keplr.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Dompet)     |
 | [Develop > Chain Development](https://docs.osmosis.zone/developing/)     | Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:--Pembangunan-Rantaian)    |
-| [Develop > Building Dapps](https://docs.osmosis.zone/developing/dapps/get_started/)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembagunan----Membina-DApp)    |
+| [Develop > Building Dapps](https://docs.osmosis.zone/developing/dapps/get_started/)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembagunan-:-Membina-DApp)    |
 | [Develop > Tools](https://docs.osmosis.zone/developing/tools/localosmosis.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Alat)    |
 | [Develop > Osmosis Core](https://docs.osmosis.zone/developing/osmosis-core/)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Teras-Osmosis)    |
 | [Develop > Networks](https://docs.osmosis.zone/developing/network/public-endpoints.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Jaringan)    |

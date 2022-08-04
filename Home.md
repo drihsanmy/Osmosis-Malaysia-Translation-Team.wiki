@@ -36,7 +36,7 @@ Source: https://docs.osmosis.zone/
 | [Validating ](https://docs.osmosis.zone/validators/)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan)     |
 | [Validating Home > Validating On Testnet](https://docs.osmosis.zone/validators/validating-testnet.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Testnet)     |
 | [Validating Home > Validating On Mainnet ](https://docs.osmosis.zone/validators/validating-mainnet.html#synced-node)   | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Mainnet)     |
-| [Integrate Home ](https://docs.osmosis.zone/integrate/)    | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi)    |
+| [Integrate Home ](https://docs.osmosis.zone/integrate/)    | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi)    |
 | [Integrate Home > Token Listings](https://docs.osmosis.zone/integrate/token-listings.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Penyenaraian-Token)     |
 | [Integrate Home > Airdrop Guide](https://docs.osmosis.zone/integrate/airdrops.html)   | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Panduan-Airdrop)     |
 | [Integrate Home > Registration](https://docs.osmosis.zone/integrate/registration.html)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Pendaftaran)     |

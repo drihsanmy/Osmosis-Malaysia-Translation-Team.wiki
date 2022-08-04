@@ -1,15 +1,15 @@
 # Pengurusan Kunci Asas
 
-Create, import, export and delete keys using the CLI keyring.
+Cipta, import, eksport dan padam kunci menggunakan cincin kekunci CLI.
 
-## Create a new key
+## Buat kunci baharu
 
 ```
 keys add <wallet_name>
 ```
 
-You can create a new key with the name `Default` as in the following example:
-::: details Example: Create a new address
+Anda boleh mencipta kunci baharu dengan nama `Default` seperti dalam contoh berikut:
+** Contoh: Buat alamat baharu**
 
 ```bash
 $ osmosisd keys add Default
@@ -27,22 +27,21 @@ It is the only way to recover your account if you ever forget your password.
 spare leopard potato hospital series salt model myself bronze print despair please mutual rival battle lumber crater brain food artwork goose west talent ritual
 ```
 
-:::
-The key comes with a "mnemonic phrase", which is serialized into a human-readable 24-word mnemonic. User can recover their associated addresses with the mnemonic phrase.
+Kunci itu didatangkan dalam bentuk "frasa mnemonik", yang disiri menjadi mnemonik 24 perkataan yang boleh dibaca oleh manusia. Pengguna boleh mendapatkan kunci mereka dengan frasa mnemonik.
 
-:::danger
-It is important that you keep the mnemonic for address secure, as there is **no way** to recover it. You would not be able to recover and access the funds in the wallet if you forget the mnemonic phrase.
+**Amaran**
+Adalah penting untuk anda memastikan mnemonik anda disimpan dengan selamat, kerana tiada cara untuk anda memulihkannya. Anda tidak akan dapat memulihkan dan mengakses dana dalam dompet jika anda terlupa frasa mnemonik.
 :::
 
-## Restore existing key by seed phrase
+## Pulihkan kunci sedia ada menggunakan frasa benih
 
 ```
 keys add <key_name> --recover
 ```
 
-You can restore an existing key with the mnemonic.
+Anda boleh memulihkan kunci sedia ada dengan mnemonik.
 
-::: details Example: Restore an existing key
+**Contoh: Pulihkan kunci sedia ada**
 
 ```bash
 $ osmosisd keys add Default_restore --recover
@@ -50,18 +49,16 @@ $ osmosisd keys add Default_restore --recover
 ## Enter your 24-word mnemonic here ##
 ```
 
-:::
-
-
-## List your keys
+## Senaraikan kunci anda
 
 ```
 keys list
 ```
 
-Multiple keys can be created when needed. You can list all keys saved under the storage path.
+Lebih dari satu kunci boleh dibuat apabila diperlukan. Anda boleh menyenaraikan semua kunci yang disimpan di bawah laluan storan.
 
-::: details Example: List all of your keys
+
+**Contoh: Senaraikan semua kunci anda**
 
 ```bash
 $ osmosisd keys list
@@ -81,17 +78,15 @@ $ osmosisd keys list
     pubkeys: []
 ```
 
-:::
-
-## Retrieve key information
+## Dapatkan maklumat penting
 
 ```
 keys show <key_name>
 ```
 
-You can retrieve key information by its name:
+Anda boleh mendapatkan semula maklumat penting melalui namanya:
 
-::: details Example: Retrieve key information - Account Address and its public key
+**Contoh: Dapatkan maklumat penting - Alamat Akaun dan kunci awamnya**
 
 ```bash
 $ osmosisd keys show Default --bech acc
@@ -104,9 +99,7 @@ $ osmosisd keys show Default --bech acc
   pubkeys: []
 ```
 
-:::
-
-::: details Example: Retrieve key information - Validator Address and its public key
+**Contoh: Dapatkan maklumat penting - Alamat Pengesah dan kunci awamnya**
 
 ```bash
 $ osmosisd keys show Default --bech val
@@ -119,9 +112,8 @@ $ osmosisd keys show Default --bech val
   pubkeys: []
 ```
 
-:::
 
-::: details Example: Retrieve key information - Consensus nodes Address and its public key
+**Contoh: Dapatkan maklumat utama - Nod konsensus Alamat dan kunci awamnya**
 
 ```bash
 $ osmosisd keys show Default --bech cons
@@ -134,22 +126,19 @@ $ osmosisd keys show Default --bech cons
   pubkeys: []
 ```
 
-:::
-
-
-## Delete a key
+## Padamkan kunci
 
 ```
 keys delete <key_name>
 ```
 
-You can delete a key in your storage path.
+Anda boleh memadamkan kunci dalam laluan storan anda.
 
-:::danger
-Make sure you have backed up the key mnemonic before removing any of your keys, as there will be no way to recover your key without the mnemonic.
-:::
+**Amaran**
+Pastikan anda telah menyimpan mnemonik kunci sebelum mengeluarkan mana-mana kunci anda, kerana tiada cara untuk memulihkan kunci anda tanpa mnemonik.
 
-::: details Example: Remove a key
+
+**Contoh: Keluarkan kunci**
 
 ```bash
 $ osmosisd keys delete Default_restore1
@@ -157,17 +146,15 @@ Key reference will be deleted. Continue? [y/N]: y
 Key deleted forever (uh oh!)
 ```
 
-:::
-
-## Export private keys
+## Eksport kunci peribadi
 
 ```
 keys export <key_name>
 ```
 
-You can export and backup your key by using the `export` subcommand:
+Anda boleh mengeksport dan membuat sandaran kunci anda dengan menggunakan subperintah `export`:
 
-::: details Example: Export your keys
+**Contoh: Eksport kunci anda**
 Exporting the key _Default_ :
 
 ```bash
@@ -182,25 +169,26 @@ type: secp256k1
 -----END TENDERMINT PRIVATE KEY-----
 ```
 
-:::
+:
 
-## The keyring-backend option
-Interacting with a node requires a public-private key pair. Keyring is the place holding the keys. The keys can be stored in different locations with specified backend type. 
+## Pilihan papar belakang keyring
+Apabila berinteraksi dengan nod, anda memerlukan pasangan kunci awam-swasta. Gantungan kunci ialah tempat memegang kunci. Kekunci boleh disimpan di lokasi yang berbeza dengan jenis papar belakang yang ditentukan.
 ```
 $ osmosisd keys [subcommands] --keyring-backend [backend type]
 ```
-### os backend
-The default `os` backend stores the keys in operating system's credential sub-system, which are comfortable to most users, yet without compromising on security. 
+### os papar belakang
+Papar belakang lalai `os` menyimpan kunci dalam subsistem kelayakan sistem operasi, yang lazimnya selesa bagi kebanyakan pengguna tanpa menjejaskan keselamatan.
 
-Here is a list of the corresponding password managers in different operating systems:
-- macOS (since Mac OS 8.6): [Keychain](https://support.apple.com/en-gb/guide/keychain-access/welcome/mac)
+Berikut ialah senarai pengurus kata laluan dalam sistem operasi yang berbeza:
+- macOS (sejak Mac OS 8.6): [Keychain](https://support.apple.com/en-gb/guide/keychain-access/welcome/mac)
 - Windows: [Credentials Management API](https://docs.miosmosoft.com/en-us/windows/win32/secauthn/credentials-management)
 - GNU/Linux:
   - [libsecret](https://gitlab.gnome.org/GNOME/libsecret)
   - [kwallet](https://api.kde.org/frameworks/kwallet/html/index.html)
 
-### file backend
-The `file` backend stores the encrypted keys inside the app's configuration directory. A password entry is required everytime a user access it, which may also occur multiple times of repeated password prompts in one single command.
+### Papar belakang file
+Papar belakang `file` menyimpan kunci yang disulitkan di dalam direktori konfigurasi aplikasi. kata laluan perlu dimasukkan setiap kali pengguna mengaksesnya. Gesaan kata laluan berulang kali dalam satu arahan mungkin juga berlak
 
-### test backend
-The `test` backend is a password-less variation of the `file` backend. It stores unencrypted keys inside the app's configuration directory. It should only be used in testing environments and never be used in production.
+
+### papar belakang test
+Papar belakang `test` ialah variasi tanpa kata laluan bagi papar belakang `file`. Ia menyimpan kunci yang tidak disulitkan di dalam direktori konfigurasi aplikasi. Ia hanya boleh digunakan dalam persekitaran ujian dan jangan sekali-kali digunakan dalam persekitaran pengeluaran.

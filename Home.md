@@ -3,7 +3,6 @@
 
 This wiki was initiated by [KingCrypto](https://web.kingcrypto.one/p/about-me.html) from [Osmosis Malaysia](https://osmosismalaysia.com/), [Sekolah Kripto.](https://info.sekolahkripto.org/p/about-us.html). In this document, you can find the parts to translated docs, the status of the translation and the relevant links for the Malay language. Credit to the Osmosis Turkish team for the translation [template.](https://hackmd.io/HZivwwNGRS2vCR21_-zYFA)
 
-DISCLAIMER NOTICE : This documentation was provided by the community as is with no guarantee of translation accuracy. If there is a conflict of definition or understanding between the English and the Malay documentation, the accuracy of definition from the English documentation superseeds.
 
 **Start date**: 03th August 2022<br>
 **Estimated end date**: 

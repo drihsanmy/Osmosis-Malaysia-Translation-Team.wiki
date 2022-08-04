@@ -43,6 +43,6 @@ Source: https://docs.osmosis.zone/
 | [Integrate Home > Liquidity](https://docs.osmosis.zone/integrate/liquidity.html)     | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Kecairan)    |
 | [Integrate Home > Liquidity Mining Incentives](https://docs.osmosis.zone/integrate/incentives.html#external-incentives)   | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Insentif-Pelombong-Kecairan)    |
 | [Integrate Home > Osmosis Zone Front End](https://docs.osmosis.zone/integrate/frontend.html)   | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Papar-Hadapan-Osmosis-Zone)     |
-| [Integrate Home > Marketing](https://docs.osmosis.zone/integrate/marketing.html#co-sponsored-twitter-competition)   | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Pemasaran)     |
+| [Integrate Home > Marketing](https://docs.osmosis.zone/integrate/marketing.html#co-sponsored-twitter-competition)   | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Pemasaran)     |
 
 ____

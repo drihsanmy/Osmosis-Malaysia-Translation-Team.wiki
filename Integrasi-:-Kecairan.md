@@ -1,6 +1,7 @@
-Kecairan
-[#](https://docs-osmosis-zone.translate.goog/integrate/liquidity.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#options-for-intial-liquidity)Pilihan untuk Kecairan Awal
-Apabila menyepadukan aset baharu, Zon Osmosis mengesyorkan kecairan bernilai sekurang-kurangnya USD $1000 dalam kumpulan sebelum ia disenaraikan ke frontier.osmosis.zone  (membuka tetingkap baharu); terdapat beberapa cara untuk menyediakan keperluan kecairan minimum.
+## **Kecairan**
+
+**[#](https://docs-osmosis-zone.translate.goog/integrate/liquidity.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#options-for-intial-liquidity)Pilihan untuk Kecairan Awal**
+Apabila menyepadukan aset baharu, Osmosis mengesyorkan penyediaan kecairan bernilai sekurang-kurangnya USD $1000 di dalam kolam sebelum ia disenaraikan di [frontier.osmosis.zone](https://frontier.osmosis.zone/); terdapat beberapa cara untuk menyediakan kecairan minimum.
 
 Harap maklum bahawa Yayasan Osmosis tidak akan mempertimbangkan sebarang pemindahan atau pinjaman token OTC
 

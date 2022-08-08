@@ -43,86 +43,94 @@ Sila ambil maklum bahawa Osmosis akan menggunakan antara muka papar hadapan alte
    - ID rantai
    - Jenis syiling BIP44 (slip44)
        - contoh,`coinType: 118`,
-awalan bech32
-Versi SDK Cosmos
-Digunakan untuk menentukan 'ciri' yang mesti dinyatakan
-Harga gas
-Harga gas yang rendah, purata dan tinggi supaya pengguna boleh sama ada menjimatkan yuran atau mempercepatkan transaksi menggunakan dompet Keplr
-Mata wang
-Mata wang staking (Maklumat tentang token staking rantai)
-Mata wang yuran (Senarai token yuran yang diterima oleh pengesah rantaian), dan
-Berdagang mata wang (Semua mata wang yang boleh didagangkan pada rantaian)
+   - awalan bech32
+   - Versi SDK Cosmos
+       - Digunakan untuk menentukan 'ciri' yang mesti dinyatakan
+   - Harga gas
+       - Harga gas yang rendah, purata dan tinggi supaya pengguna boleh menjimatkan yuran atau mempercepatkan transaksi menggunakan dompet Keplr
+   - Mata wang
+   - Mata wang staking (Maklumat tentang token staking bagi sesuatu rantai)
+   - Mata wang yuran (Senarai token yuran yang diterima oleh pengesah rantaian), dan
+   - Mata wang dagangan (Semua mata wang yang boleh didagangkan pada rantaian)
+
 Data aset:
-Fail Imej Logo Token (kedua-dua .png dan .svg disyorkan)
-Nota: Pada masa ini, .png diperlukan untuk dapat dipaparkan pada info.osmosis.zone
-Nota: fail imej hendaklah diberi tajuk tepat dengan Simbol token dalam huruf kecil. Cth, untuk 'ATOM', tajuk fail atom.pngdanatom.svg
-Denominasi
-denominasi minimum syiling
-Untuk token IBC biasa:
-Ia kelihatan seperti 'ibc/...'
-Untuk token CW20:
-Denominasi minimum ialahcw20:<CONTRACT ADDRESS>
-Juga memerlukan alamat kontrak CW20<>ICS20
-Untuk aset yang asalnya asing kepada rantaian pendaftaran:
-Denominasi minimum ialah denom 'ibc/...' pada rantaian pendaftaran
-Juga memerlukan keseluruhan Laluan Pemindahan IBC dengan denominasi asal
-Alias ​​Denominasi Minimum Syiling (denominasi untuk unit token yang terkecil dan tidak boleh dibahagikan (cth, 'uatom'))
-Denominasi syiling (denominasi untuk token 'keseluruhan' (cth, 'ATOM'))
-Tempat perpuluhan syiling (cth, 'ATOM' boleh dibahagikan kepada mikro-ATOM, oleh itu ia mempunyai 6 tempat perpuluhan--1 ATOM == 1,000,000 uatom)
-Data Harga Aset, sama ada:
-ID CoinGecko (pilihan, tetapi harus disertakan jika dan apabila ada)
-Rujuk Senarai Syiling CoinGecko terkini  (membuka tetingkap baharu), atau
-pool:<coin minimal denomination>(alternatif lalai, jika tiada ID CoinGecko wujud lagi)
-Alternatif hanya boleh digunakan jika terdapat kumpulan yang boleh diterima dengan aset baharu
-Lihat: Cara Menentukan Oracle Harga Aset pada Zon Osmosis (Kolam Kecairan) (membuka tetingkap baharu)
-Tetapkan butiran Sambungan IBC:
-Saluran sumber (saluran Osmosis ke rantai pendaftaran)
-Saluran destinasi (Mendaftarkan saluran rantaian kepada Osmosis)
-URL jambatan (hanya jika pemindahan IBC biasa tidak boleh dilakukan)
-OSMO yang mencukupi untuk yuran penciptaan kolam (100 OSMO) dan kecairan awal kumpulan OSMO (bernilai USD $1000)
-Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
-#Langkah-langkah
-Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
-README.md (membuka tetingkap baharu)
-Semak Dokumen Keplr untuk ciri Rantaian Cadangan (membuka tetingkap baharu)
-Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
-public/assets/tokens/:
-Tambah imej logo token
-src/config.ts:
-Tambahkan Aset keIBCAssetInfos
-Pastikan anda memasukkan URL jambatan luaran jika tapak luaran diperlukan untuk menyambung kepada aset ke dan dari Osmosis
-Lihat contoh di bawah
-Tambahkan Rantaian keEmbedChainInfos: ChainInfoWithExplorer
-Sertakan RPC dan REST API yang optimum
-Pastikan anda memasukkan jenis syiling
-Pastikan anda memasukkan awalan bech32
-Pastikan anda memasukkan pegangan, yuran dan mata wang lain
-Untuk setiap mata wang, pastikan anda memasukkan Oracle Harga Aset sebagaiCoinGeckoID:
-pilih ID CoinGecko sebenar, jika ada
-jika tidak, gunakanpool:<coin minimal denom>
-Sertakan ciri - 'stargate' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.40+
-'ibc-transfer' -- mesti dinyatakan jika pemindahan IBC mengikut piawaian ICS20 telah didayakan pada rantaian
-'no-legacy-stdTx' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.43+, tetapi masih disyorkan untuk menentukan, tanpa mengira versi Cosmos SDK
-'ibc-go' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.43+ dan import repositori ibc-go
-Cth,features: ['stargate', 'ibc-transfer', 'no-legacy-stdTx', 'ibc-go'],
-Sertakan langkah harga gas
-Sertakan laluan penjelajah rantai
-Pilih Mintscan, jika ada
-Nota: berhati-hati dan alih keluar sebarang tanda dolar ($) dalam URL, yang mungkin disertakan dalam URL Penjelajah dalam Pendaftaran Rantaian Cosmos
-Lihat contoh di bawah
-Sahkan deposit dan pengeluaran aset daripada pautan pementasan Cloudflare yang dihasilkan
-#Contoh
+   - Fail Imej Logo Token (kedua-dua .png dan .svg adalah disyorkan)
+       - Nota: Pada masa ini, .png diperlukan untuk mepaparkan token di info.osmosis.zone
+       - Nota: fail imej hendaklah diberi nama yang serupa dengan simbol token dalam huruf kecil. Contoh, untuk 'ATOM', tajuk fail `atom.png` dan `atom.svg`
+   - Denominasi
+       - denominasi minimum syiling
+            - Untuk token IBC biasa:
+                 - Ia kelihatan seperti 'ibc/...'
+            - Untuk token CW20:
+                 - Denominasi minimum ialahcw20:<CONTRACT ADDRESS>
+                 - Juga memerlukan alamat kontrak CW20<>ICS20
+            - Untuk aset yang asalnya asing kepada rantaian pendaftaran:
+                 - Denominasi minimum ialah denom 'ibc/...' pada rantaian pendaftar
+                 - Juga memerlukan keseluruhan Laluan Pemindahan IBC dengan denominasi asal
+             - Alias ​​Denominasi Minimum Syiling (denominasi untuk unit token yang terkecil dan tidak boleh dibahagikan (contoh, 'uatom'))
+       - Denominasi syiling (denominasi untuk 'keseluruhan' token (contoh, 'ATOM'))
+       - Titik perpuluhan syiling (contoh, 'ATOM' boleh dibahagikan kepada mikro-ATOM, oleh itu ia mempunyai 6 titik perpuluhan--1 ATOM == 1,000,000 uatom)
+- Data Harga Aset, sama ada:
+   - ID CoinGecko (pilihan, tetapi harus disertakan jika dan apabila ada)
+       - Rujuk Senarai Syiling CoinGecko [terkini](https://api.coingecko.com/api/v3/coins/list) , atau
+       - `pool:<coin minimal denomination>` (alternatif lalai, jika ID CoinGecko tidak wujud lagi)
+             - Alternatif ini hanya boleh digunakan jika terdapat kecairan kolam yang mencukupi dengan aset baharu tersebut
+             ` Lihat: Cara Menentukan [Oracle](https://docs.osmosis.zone/integrate/frontend.html#how-to-specify-asset-price-oracle-on-osmosis-zone-liquidity-pool) Harga Aset pada Osmosis Zone (Kolam Kecairan) 
+- Tetapan butiran Sambungan IBC:
+    - Saluran sumber (saluran Osmosis ke rantai pendaftar)
+    - Saluran destinasi (rantai pendaftar kepada Osmosis)
+- URL jambatan (hanya jika pemindahan IBC biasa tidak boleh dilakukan)
+- OSMO yang mencukupi untuk yuran penciptaan kolam (100 OSMO) dan kecairan awal kumpulan OSMO (bernilai USD $1000)
+- Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan memohon permintaan tarik
+
+## **#Langkah-langkah**
+1. Semak [dokumen](https://github.com/osmosis-labs/osmosis-frontend) Repo Papar Hadapan Osmosis:
+   - [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md) 
+2. Semak [dokumen](https://docs.keplr.app/api/suggest-chain.html) Keplr untuk fungsi Mencadangkan Rantaian 
+3.Pohon permintaan tarik cabang dengan perubahan yang diperlukan seperti berikut:
+   - `public/assets/tokens/:`
+        - Tambah imej logo token
+   - `src/config.ts:`
+        - Tambahkan Aset ke `IBCAssetInfos`
+        - Pastikan anda memasukkan URL jambatan luaran jika tapak luaran diperlukan untuk menyambung aset ke / dari Osmosis
+
+Lihat contoh di bawah:
+   - Tambahkan Rantaian ke `EmbedChainInfos: ChainInfoWithExplorer`
+         - Sertakan RPC dan REST API yang optimum
+         - Pastikan anda memasukkan jenis syiling
+         - Pastikan anda memasukkan awalan bech32
+         - Pastikan anda memasukkan stake, yuran dan mata wang lain
+             - Untuk setiap mata wang, pastikan anda memasukkan Oracle Harga Aset sebagai `CoinGeckoID:`
+                    - pilih ID CoinGecko yang sebenar, jika ada
+                    - jika tidak, gunakan `pool:<coin minimal denom>`
+        - Sertakan ciri - 'stargate' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.40+
+                   - 'ibc-transfer' -- mesti dinyatakan jika pemindahan IBC mengikut piawaian ICS20 telah didayakan pada rantaian ini
+                   - 'no-legacy-stdTx' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.43+.Ia juga disyorkan bagi Cosmos SDK versi yang lain.
+                   - 'ibc-go' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.43+ dan import repositori ibc-go
+                   - Contoh, `features: ['stargate', 'ibc-transfer', 'no-legacy-stdTx', 'ibc-go'],`
+        - Sertakan langkah harga gas
+        - Sertakan laluan penjelajah rantai
+                  - Pilih Mintscan, jika ada
+                  - Nota: berhati-hati dan alih keluar sebarang tanda dolar ($) dalam URL, yang mungkin disertakan dalam URL Pendaftar Rantaian Cosmos
+         - Lihat contoh di bawah
+4. Sahkan deposit dan pengeluaran aset daripada pautan pementasan Cloudflare yang dihasilkan
+
+
+**#Contoh**<br>
 Contoh config.ts::IBCAssetInfos:
 
-ATOM, token asli daripada Cosmos Hub:
+- ATOM, sebuah token asli di Cosmos Hub:
+```
     {
         counterpartyChainId: 'cosmoshub-4',
         sourceChannelId: 'channel-0',
         destChannelId: 'channel-141',
         coinMinimalDenom: 'uatom',
     },
-NETA, token CW20 daripada Juno:
-Nota: saluran-42 ialah saluran Osmosis kepada Juno untuk aset Juno asli, tetapi saluran-169 ialah saluran Osmosis kepada kontrak CW20<>ICS20 pada Juno ini, yang pada masa ini memuatkan NETA, MARBLE, BLOCK, HOPE, RACOON, dan kemungkinan lain Token CW20 pada masa hadapan
+```
+- NETA, token CW20 daripada Juno:
+      - Nota: saluran-42 ialah saluran Osmosis kepada Juno untuk aset Juno asli, tetapi saluran-169 ialah saluran Osmosis kepada kontrak CW20<>ICS20 pada Juno, yang pada masa ini memuatkan NETA, MARBLE, BLOCK, HOPE, RACOON, dan kemungkinan token-token CW20 yang lain pada masa hadapan
+```
     {
         counterpartyChainId: 'juno-1',
         sourceChannelId: 'channel-169',
@@ -130,9 +138,11 @@ Nota: saluran-42 ialah saluran Osmosis kepada Juno untuk aset Juno asli, tetapi 
         coinMinimalDenom: 'cw20:juno168ctmpyppk90d34p3jjy658zf5a5l3w8wk35wht6ccqj4mr0yv8s4j5awr',
         ics20ContractAddress: 'juno1v4887y83d6g28puzvt8cl0f3cdhd3y6y9mpysnsp3k8krdm7l6jqgm0rkn',
     },
-PSTAKE, token ICS20 yang berasal daripada rantaian Jambatan Graviti, dipindahkan melalui rantaian Kegigihan, dan akhirnya datang ke Osmosis (iaitu, tidak terus ke Osmosis dari Jambatan Graviti):
-Nota: saluran-38 ialah saluran rantaian Kegigihan ke jambatan Graviti
-Nota: gravity0xfB5...006 ialah denominasi Gravity Chain bagi PSTAKE (berasal dari Ethereum)
+```
+- PSTAKE, token ICS20 yang berasal daripada rantaian Jambatan Graviti, dipindahkan melalui rantaian Persistence, dan akhirnya datang ke Osmosis (iaitu, tidak terus ke Osmosis dari Jambatan Graviti):
+    - Nota: saluran-38 ialah saluran rantaian Persistence ke jambatan Graviti
+    - Nota: gravity0xfB5...006 ialah denominasi Gravity Chain bagi PSTAKE (berasal dari Ethereum)
+```
     {
         counterpartyChainId: 'core-1',
         sourceChannelId: 'channel-4',
@@ -140,7 +150,9 @@ Nota: gravity0xfB5...006 ialah denominasi Gravity Chain bagi PSTAKE (berasal dar
         coinMinimalDenom: 'ibc/A6E3AF63B3C906416A9AF7A556C59EA4BD50E617EFFE6299B99700CCB780E444',
         ibcTransferPathDenom: 'transfer/channel-38/gravity0xfB5c6815cA3AC72Ce9F5006869AE67f18bF77006',
     },
-INJ, token pertaruhan dan yuran untuk rantaian Injektif. Injektif menggunakan tapak luaran untuk merapatkan token antara Rantaian Injektif dan Osmosis, oleh itu kami menentukan deposit tersuai dan menarik balik penggantian URL:
+```
+- INJ, token stake dan yuran untuk rantaian Injektif. Injektif menggunakan tapak luaran untuk menghantar token antara Rantaian Injektif dan Osmosis. oleh itu kami menggnakan URL deposit dan pengeluaran khusus secara tersuai:
+```
 {
 	counterpartyChainId: 'injective-1',
 	sourceChannelId: 'channel-122',
@@ -149,8 +161,11 @@ INJ, token pertaruhan dan yuran untuk rantaian Injektif. Injektif menggunakan ta
 	depositUrlOverride: 'https://hub.injective.network/bridge/?destination=osmosis&origin=injective&token=inj',
 	withdrawUrlOverride: 'https://hub.injective.network/bridge/?destination=injective&origin=osmosis&token=inj',
 },
-Contoh config.ts::EmbedChainInfos: ChainInfoWithExplorer: - Rantaian Juno, dengan aset asli JUNO disenaraikan sebagai pegangan, yuran dan token mata wang. - Nota: Aset CW20 mempunyai simbol aset yang dilampirkan pada alamat kontrak sebagai coinMinimalDenom.
+```
 
+Contoh config.ts::EmbedChainInfos: ChainInfoWithExplorer: - Rantaian Juno, dengan aset asli JUNO disenaraikan sebagai stake, yuran dan token mata wang. - Nota: Aset CW20 mempunyai simbol aset yang dilampirkan pada alamat kontrak sebagai coinMinimalDenom.
+
+```
 {
 	rpc: 'https://rpc-juno.keplr.app',
 	rest: 'https://lcd-juno.keplr.app',
@@ -211,46 +226,57 @@ Contoh config.ts::EmbedChainInfos: ChainInfoWithExplorer: - Rantaian Juno, denga
 	features: ['stargate', 'ibc-transfer'],
 	explorerUrlToTx: 'https://www.mintscan.io/juno/txs/{txHash}',
 },
-#Cara Menambah Kolam pada Halaman Perdagangan Osmosis
-#Tujuan
-Penghala halaman Perdagangan Zon Osmosis melihat set kumpulan terhad untuk memilih kumpulan 'terbaik' berdasarkan kumpulan atau laluan yang menawarkan harga spot terbaik pada nilai dagangan $0. Ia tidak mengubah mengambil kira yuran slip atau swap semasa penghalaan, jadi adalah penting untuk hanya memasukkan kumpulan dengan yuran swap yang agak rendah (biasanya 0.2-0.3%) dan kecairan yang tinggi. Jika kecairan rendah, maka dagangan bernilai tinggi boleh menghadapi gelinciran yang sangat tinggi, walaupun terdapat laluan gelinciran rendah.
+```
 
-Contohnya, Pool 562 LUNA/UST mempunyai kecairan yang tinggi, tetapi juga dikenakan yuran swap sebanyak 0.535%. Sementara itu, laluan multihop alternatif juga wujud; kumpulan 560 OSMO/UST dan 561 OSMO/LUNA juga mempunyai kecairan yang tinggi, dan kedua-duanya hanya mempunyai yuran swap 0.2%. Oleh kerana multihop dengan (0.2% + 0.2%) = 0.4% jumlah yuran swap dikenakan yuran swap yang lebih rendah daripada Pool 562 (pada 0.535%), multihop lebih diutamakan. Hanya dalam kes yang melampau, kegelinciran melalui multihop lebih tinggi, dan dalam hampir setiap kes, multihop akan menawarkan tawaran yang lebih baik kepada peniaga. Oleh itu, kami tidak memasukkan Pool 562 pada halaman Trade.
+**#Cara Menambah Kolam pada Halaman Perdagangan Osmosis**
 
-#Prasyarat
-Semua aset dalam kumpulan telah ditambahkan pada halaman Aset Osmosis (atau syarat bersama)
-Lihat: Cara Menambah Aset pada Halaman Aset Osmosis (membuka tetingkap baharu)
-Kolam telah dibuat
-Lihat: Cara membuat Kolam Kecairan (membuka tetingkap baharu)
-Kolam renang boleh diterima
-Kriteria untuk kolam yang boleh diterima adalah lebih kurang seperti berikut:
-Hanya mengandungi 2 token
-Mengandungi Aset Asas biasa (iaitu, OSMO, ATOM atau UST)
-pemberat 50/50
-0% bayaran keluar
-Tiada gabenor masa depan (ditetapkan kepada kosong (""))
-0.2-0.3% yuran pertukaran
-Kecairan yang mencukupi (sekurang-kurangnya bernilai USD $1000)
-#Keperluan
-Butiran kolam:
-Nombor kolam
-Aset kolam
-Aset denominasi minimum
-Laluan pemindahan IBC aset
-Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
-#Langkah-langkah
-Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
-README.md (membuka tetingkap baharu)
-Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
-src/stores/root.ts:
-Tambahkan pasangan aset keGammSwapManager
-Pesanan tidak penting
-Nota: untuk token CW20, denominasi minimum digunakan. IE, kontrak token asal digunakan, bukan kontrak CW20-ICS20
-Nota: untuk token mutlihop IBC, semua butiran pemindahan IBC diperlukan
+**#Tujuan**
+Penghala bagi halaman perdagangan Osmosis hanya akan melihat set kolam yang terhad. Ini bertujuan agar hanya kolam yang 'terbaik' yang akan dipilih berdasarkan kolam atau laluan yang menawarkan harga spot terbaik pada nilai dagangan $0. Ia tidak mengubah kiraan yuran swap atau kegelinciran semasa penghalaan. Oleh itu, adalah penting untuk hanya memasukkan kolam dengan yuran swap yang agak rendah (biasanya 0.2-0.3%) dan kecairan yang tinggi. Jika kecairannya rendah, maka dagangan bernilai tinggi boleh menghadapi kegelinciran yang sangat tinggi, walaupun terdapat laluan kegelinciran yang lebih rendah.
+
+Contohnya, Pool 562 LUNA/UST mempunyai kecairan yang tinggi, tetapi juga dikenakan yuran swap sebanyak 0.535%. Sementara itu, laluan multihop alternatif juga wujud; kumpulan 560 OSMO/UST dan 561 OSMO/LUNA juga mempunyai kecairan yang tinggi, dan kedua-duanya hanya mempunyai yuran swap sebanyak 0.2%. Dengan multihop, pengguna hanya membayar (0.2% + 0.2%) = 0.4%. Jumlah yuran swap dikenakan melalui multihop adalah lebih rendah daripada Pool 562 (pada 0.535%). Maka, multihop akan diutamakan. Hanya dalam kes yang terpencil, kegelinciran melalui multihop adalah lebih tinggi. Maka bagi hampir setiap kes, multihop akan menawarkan tawaran yang lebih baik kepada pengguna. Oleh itu, kami tidak akan memasukkan Pool 562 pada halaman Trade.
+
+**#Prasyarat**
+- Semua aset dalam kolam telah ditambahkan pada halaman Aset Osmosis (atau sebagai syarat bersama)
+      - Lihat: Cara [menambah](https://docs.osmosis.zone/integrate/frontend.html#how-to-add-an-asset-onto-the-osmosis-assets-page) Aset pada Halaman Aset Osmosis 
+- Kolam telah dibuat
+     - Lihat: Cara membuat Kolam [https://docs.osmosis.zone/developing/modules/spec-gamm.html#create-pool](kecairan) 
+- Kolam boleh diterima
+     - Kriteria untuk kolam yang boleh diterima adalah seperti berikut:
+            - Hanya mengandungi 2 token
+            - Mengandungi Aset Asas yang biasa (iaitu, OSMO, ATOM atau UST)
+            - pemberat 50/50
+            - 0% bayaran keluar
+            - Tiada governor masa depan (ditetapkan kepada kosong (""))
+            - 0.2-0.3% yuran pertukaran
+            - Kecairan yang mencukupi (sekurang-kurangnya bernilai USD $1000)
+
+**#Keperluan**
+
+- Butiran kolam:
+      - Nombor kolam
+      - Aset kolam
+          - Aset denominasi minimum
+          - Laluan pemindahan aset IBC
+- Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menmohon permintaan tarik
+
+
+**#Langkah-langkah**
+1. Semak [dokumen](https://github.com/osmosis-labs/osmosis-frontend/tree/frontier) repo papar hadapan Osmosis:
+    - [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
+2. Pohon permintaan tarik cabang dengan perubahan yang diperlukan kepada yang berikut:
+   - `src/stores/root.ts`:
+        - Tambahkan pasangan aset ke `GammSwapManager`
+             - turutan adalah tidak penting
+             - Nota: untuk token CW20, denominasi minimum digunakan; kontrak token asal digunakan, bukan kontrak CW20-ICS20
+             - Nota: untuk token mutlihop IBC, semua butiran pemindahan IBC diperlukan
+
 Lihat contoh di bawah
-#Contoh
+
+**#Contoh**
 Kolam 1:
-Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan ATOM
+Kolam ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan ATOM
+	- This pool will be considered by the router when trading between OSMO and ATOM
+```
 {
 	poolId: '1',
 	currencies: [
@@ -266,8 +292,11 @@ Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO da
 		},
 	],
 },
+```
+
 Kolam 631:
-Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan NETA, token CW20 asing
+Kolam ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan NETA, token CW20 asing
+```
 {
 	poolId: '631',
 	currencies: [
@@ -286,8 +315,9 @@ Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO da
 		},
 	],
 },
+```
 Kolam 648:
-Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan PSTAKE, token IBC-multihop
+Kolam ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan PSTAKE, token IBC-multihop
 {
 	poolId: '648',
 	currencies: [
@@ -309,48 +339,61 @@ Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO da
 		},
 	],
 },
-#Cara Menentukan Oracle Harga Aset pada Zon Osmosis (Kolam Kecairan)
-#Tujuan
-Prosedur ini akan menyediakan mekanisme penetapan harga aset lalai untuk aset menunjukkan harganya di seluruh Zon Osmosis. Jika suapan Harga CoinGecko wujud, pilih untuk menggunakannya (Lihat: Cara Menentukan Oracle Harga Aset pada Zon Osmosis (CoinGecko)  (membuka tetingkap baharu)). Mekanisme penetapan harga ini berfungsi dengan mengambil harga spot semasa aset daripada kumpulan dengan Aset pada harga yang diketahui. Sebagai contoh, kita mungkin tidak mengetahui harga syiling Foo secara langsung, tetapi kita boleh mengandaikan ia adalah harga, katakan, $2.00 dengan melihat bahawa ia didagangkan pada 1 FOO setiap 2 UST dalam kumpulan FOO/UST.
+```
 
-#Pra-syarat
-Aset berada dalam Kolam
-Lihat: Cara membuat Kolam Kecairan (membuka tetingkap baharu)
-Kolam yang mengandungi Aset boleh diterima
-Kriteria untuk kumpulan 'boleh diterima' adalah kira- kira seperti berikut:
-Hanya mengandungi 2 token
-Mengandungi Aset Asas biasa (iaitu, OSMO, ATOM atau UST)
-pemberat 50/50
-0% bayaran keluar
-Tiada gabenor masa depan (ditetapkan kepada kosong (""))
-0.2-0.3% yuran pertukaran
-Kecairan yang mencukupi (sekurang-kurangnya bernilai USD $1000)
-#Keperluan
-Butiran kolam
-Nombor (ID Kolam)
-Aset
-denominasi minimum syiling
-saluran sumber (jika Aset asing)
-Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
-#Langkah-langkah
-Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
-README.md (membuka tetingkap baharu)
-Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
-src/stores/root.ts
-Nyatakan kolam di bawahRootStore::constructor::priceStore::queriesStore
+**#Cara Menentukan Oracle Harga Aset pada Zon Osmosis (Kolam Kecairan)**<br>
+**#Tujuan**
+Prosedur ini akan menyediakan mekanisme penetapan harga aset secara lalai bagi aset memaparkan harganya di seluruh Osmosis Zon. Jika suapan Harga CoinGecko wujud, pilih data  tersebut. (Lihat: Cara Menentukan Oracle Harga Aset pada Osmosis Zon ([Coingecko](https://docs.osmosis.zone/integrate/frontend.html#how-to-specify-asset-price-oracle-on-osmosis-zone-liquidity-pool))). Mekanisme penetapan harga ini berfungsi dengan mengambil harga spot semasa aset daripada kolam dengan aset tersebut pada harga yang diketahui. Sebagai contoh, kita mungkin tidak mengetahui harga syiling Foo secara langsung, tetapi kita boleh mengandaikan harganya, katakan, $2.00 apabila melihat bahawa ia didagangkan pada 1 FOO setiap 2 UST dalam kumpulan FOO/UST.
+
+**#Pra-syarat**
+
+- Aset berada dalam Kolam
+    - Lihat: Cara membuat [kolam kecairan](https://docs.osmosis.zone/integrate/frontend.html#how-to-add-an-asset-onto-the-osmosis-assets-page) 
+- Kolam mengandungi aset yang boleh diterima
+    - Kriteria untuk kumpulan 'boleh diterima' adalah seperti berikut:
+         - Hanya mengandungi 2 token
+         - Mengandungi Aset Asas yang biasa (iaitu, OSMO, ATOM atau UST)
+         - pemberat 50/50
+         - 0% bayaran keluar
+         - Tiada governor masa depan (ditetapkan kepada kosong (""))
+         - 0.2-0.3% yuran pertukaran
+         - Kecairan yang mencukupi (sekurang-kurangnya bernilai USD $1000)
+
+**#Keperluan**
+- Butiran kolam
+      - Nombor (ID Kolam)
+      - Aset
+- denominasi minimum syiling
+- saluran sumber (jika Aset asing)
+- Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan memohon permintaan tarik
+
+
+**#Langkah-langkah**
+1. Semak [dokumen](https://github.com/osmosis-labs/osmosis-frontend/tree/frontier) repo papar hadapan Osmosis: 
+   - [READ.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
+2. Serahkan permohonan tarik cawangan dengan perubahan yang diperlukan kepada yang berikut:
+   `src/stores/root.ts`
+3. Nyatakan kolam di bawah `RootStore::constructor::priceStore::queriesStore`
 alternativeCoinId: 'pool:<minimal coin denom>'
-poolID: '<pool number>',
-spotPriceSourceDenom: <asset of known price::coin minimal denomination>
-spotPriceDestDenom: <asset of unknown price::coin minimal denomination>
-destCoinId: 'osmosis'
+   - `poolID: '<pool number>',`
+    - `spotPriceSourceDenom: <asset of known price::coin minimal denomination>`
+    - `spotPriceDestDenom: <asset of unknown price::coin minimal denomination>`
+    - `destCoinId: 'osmosis'`
+
 Lihat contoh di bawah
-src/config.ts
-Tambahkan Id syiling alternatif di bawah setiap spesifikasi Aset dalamEmbedChainInfos: ChainInfoWithExplorer
-Cth,coinGeckoId: 'pool:ugraviton'
-Ambil perhatian bahawa banyak aset disenaraikan sebagai mata wang yang dipertaruhkan, mata wang pembayaran yuran dan sebagai mata wang dagangan untuk rantaian; Id syiling hendaklah ditambahkan pada setiap penyenaraian aset
+
+`src/config.ts`
+Tambahkan ID syiling alternatif di bawah setiap spesifikasi aset dalam `EmbedChainInfos: ChainInfoWithExplorer`
+
+Contoh,`coinGeckoId: 'pool:ugraviton'`
+
+Ambil perhatian bahawa banyak aset yang disenaraikan sebagai mata wang yang distake, mata wang pembayaran yuran dan sebagai mata wang dagangan untuk rantaian; ID syiling hendaklah ditambahkan pada setiap penyenaraian aset
+
 Lihat contoh di bawah
+
 #Contoh
 Kolam 1:
+```
 {
 	alternativeCoinId: 'pool:uosmo',
 	poolId: '1',
@@ -358,8 +401,12 @@ Kolam 1:
 	spotPriceDestDenom: DenomHelper.ibcDenom([{ portId: 'transfer', channelId: 'channel-0' }], 'uatom'),
 	destCoinId: 'cosmos',
 },
+```
+
 Kolam 631:
 Kolam ini mengandungi token CW20 asing. Perhatikan cara cw20:awalan alamat kontrak.
+
+```
 {
 	alternativeCoinId: 'pool:neta',
 	poolId: '631',
@@ -370,8 +417,12 @@ Kolam ini mengandungi token CW20 asing. Perhatikan cara cw20:awalan alamat kontr
 	spotPriceDestDenom: 'uosmo',
 	destCoinId: 'osmosis',
 },
+```
+
 Kolam 648:
 Kolam ini mengandungi token IBC-multihop. Perhatikan bagaimana semua laluan pemindahan disertakan.
+
+```
 {
 	alternativeCoinId: 'pool:pstake',
 	poolId: '648',
@@ -385,11 +436,14 @@ Kolam ini mengandungi token IBC-multihop. Perhatikan bagaimana semua laluan pemi
 	spotPriceDestDenom: 'uosmo',
 	destCoinId: 'osmosis',
 },
+
 Contoh config.ts::EmbedChainInfos: ChainInfoWithExplorer:
 
 Maklumat rantaian Umee:
-Perhatikan yang coinGeckoId: 'pool:uumee',dinyatakan tiga kali, sekali di bawah setiap penyenaraian mata wang
-Nota: sebaik sahaja UMEE mendapat penyenaraian dan suapan harga langsung di CoinGecko, nilai di sini kemudiannya harus digantikan dengan CoinGeckoID, cth,coingGeckoId: 'umee'
+
+Perhatikan yang `coinGeckoId: 'pool:uumee',` dinyatakan tiga kali, sekali di bawah setiap penyenaraian mata wang
+Nota: sebaik sahaja UMEE mendapat penyenaraian dan suapan harga langsung di CoinGecko, nilai di sini kemudiannya harus digantikan dengan CoinGeckoID, contoh `coingGeckoId: 'umee'`
+```
 {
 	rpc: 'https://rpc.aphrodite.main.network.umee.cc',
 	rest: 'https://api.aphrodite.main.network.umee.cc',
@@ -427,30 +481,39 @@ Nota: sebaik sahaja UMEE mendapat penyenaraian dan suapan harga langsung di Coin
 	features: ['stargate', 'ibc-transfer', 'no-legacy-stdTx'],
 	explorerUrlToTx: 'https://www.mintscan.io/umee/txs/{txHash}',
 },
-#Cara Menentukan Oracle Harga Aset pada Zon Osmosis (CoinGecko)
-#Tujuan
-Prosedur ini akan mengemas kini oracle harga untuk aset itu untuk menggunakan nilai CoinGecko untuk paparan di Zon Osmosis. Ini lebih disukai daripada mekanisme oracle harga lalai. Jika tiada suapan harga CoinGecko untuk aset tersebut, kami masih boleh menggunakan kaedah alternatif (Lihat: Cara Menentukan Harga Aset Oracle pada Zon Osmosis (Kolam Kecairan)  (membuka tetingkap baharu)).
+```
 
-#Pra-syarat
-Aset telah ditambahkan pada halaman Aset Osmosis
-Lihat: Cara Menambah Aset pada Halaman Aset Osmosis (membuka tetingkap baharu)
-Aset yang disenaraikan di CoinGecko (pilihan)
-Lihat: Cara untuk mendapatkan aset ke CoinGecko (membuka tetingkap baharu)
-Aset mempunyai suapan harga yang berfungsi pada CoinGecko
-#Keperluan
-ID CoinGecko Aset
-Rujuk [Senarai Syiling CoinGecko terkini (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://api.coingecko.com/api/v3/coins/list)
-Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
-#Langkah-langkah
-Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
-README.md (membuka tetingkap baharu)
-Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
-src/config.ts
-Tambahkan ID CoinGecko aset di bawah setiap spesifikasi Aset dalamEmbedChainInfos: ChainInfoWithExplorer
-Cth,coinGeckoId: 'juno-network'
-Ambil perhatian bahawa banyak aset disenaraikan sebagai mata wang yang dipertaruhkan, mata wang pembayaran yuran dan sebagai mata wang dagangan untuk rantaian; Id syiling hendaklah ditambahkan pada setiap penyenaraian aset
+
+**#Cara Menentukan Oracle Harga Aset pada Osmosis Zon **
+
+**#Tujuan**
+Prosedur ini akan mengemas kini oracle harga untuk aset itu untuk menggunakan nilai CoinGecko untuk paparan di Osmosis Zon. Ini lebih disukai berbanding mekanisme oracle harga lalai. Jika tiada suapan harga CoinGecko untuk aset tersebut, kami masih boleh menggunakan kaedah [alternatif](https://docs.osmosis.zone/integrate/frontend.html#how-to-specify-asset-price-oracle-on-osmosis-zone-liquidity-pool)(Lihat: Cara Menentukan Harga Aset Oracle pada Zon Osmosis (Kolam Kecairan) ).
+
+**#Pra-syarat**
+-Aset telah ditambahkan pada halaman Aset Osmosis
+   - Lihat: Cara Menambah Aset pada Halaman Aset [Osmosis](https://docs.osmosis.zone/integrate/frontend.html#how-to-add-an-asset-onto-the-osmosis-assets-page) 
+- Aset yang disenaraikan di CoinGecko (pilihan)
+   - Lihat: Cara untuk mendapatkan aset ke [Coingecko](https://docs.osmosis.zone/integrate/registration.html#how-to-enlist-an-asset-onto-coingecko)
+   - Aset mempunyai suapan harga yang berfungsi pada CoinGecko
+
+**#Keperluan**
+-ID CoinGecko Aset
+Rujuk [Senarai Syiling CoinGecko terkini ](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://api.coingecko.com/api/v3/coins/list)
+-Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan memohon permintaan tarik
+
+**#Langkah-langkah**
+- Semak dokumen repo [papar hadapan](https://github.com/osmosis-labs/osmosis-frontend/tree/frontier)Osmosis:
+    - [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md) 
+- Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
+- `src/config.ts`
+- Tambahkan ID CoinGecko aset di bawah setiap spesifikasi Aset dalam `EmbedChainInfos: ChainInfoWithExplorer
+     - Contoh,`coinGeckoId: 'juno-network'`
+
+Ambil perhatian bahawa banyak aset disenaraikan sebagai mata wang yang stake, mata wang pembayaran yuran dan sebagai mata wang dagangan untuk rantaian; ID syiling hendaklah ditambahkan pada setiap penyenaraian aset
 Lihat contoh di bawah
-#Contoh
+
+**#Contoh**
+```
 {
 	rpc: 'https://rpc-juno.keplr.app',
 	rest: 'https://lcd-juno.keplr.app',
@@ -506,47 +569,57 @@ Lihat contoh di bawah
 	features: ['stargate', 'ibc-transfer'],
 	explorerUrlToTx: 'https://www.mintscan.io/juno/txs/{txHash}',
 },
-#Cara Menambah Tolok Insentif Luaran pada Halaman Kolam Osmosis
-#Tujuan
-Projek tanpa kebenaran boleh menambah tolok insentif luaran untuk kedudukan LP terikat. Untuk mengetahui lebih lanjut mengenai Insentif Perlombongan Kecairan luaran, lihat Insentif Perlombongan Kecairan: Insentif Luaran  (membuka tetingkap baharu).
+```
 
-Prosedur ini mengarahkan cara untuk memaparkan tolok insentif tersebut pada halaman kolam sebagai ganjaran tambahan. Ditunjukkan di bawah ialah contoh insentif luaran yang ditambahkan pada kumpulan CHEQ / OSMO.
+**#Cara Menambah Tolok Insentif Luaran pada Halaman Kolam Osmosis**
 
-imej
+**#Tujuan**
+Projek-projek boleh menambah tolok insentif luaran untuk kedudukan LP terikat tanpa memohon sebarang kebenaran. Untuk mengetahui lebih lanjut mengenai Insentif Perlombongan Kecairan luaran, lihat Insentif Perlombongan Kecairan:[insentif luaran](https://docs.osmosis.zone/integrate/incentives.html#external-incentives) .
 
-#Pra-syarat
-Aset telah ditambahkan pada halaman Aset Zon Osmosis
-Lihat: Cara Menambah Aset pada halaman Aset Osmosis (membuka tetingkap baharu)
-Kolam telah dibuat
-Lihat: Cara Membuat Kolam Kecairan (membuka tetingkap baharu)
-Tolok Insentif Luaran telah dibuat
-Lihat: Cara Menambah Tolok Insentif Luaran pada Kolam Kecairan (membuka tetingkap baharu)
-#Keperluan
-Butiran Tolok Insentif Luaran:
-ID Tolok
-Denominasi Token yang Diedarkan (cth, 'ibc/...')
-Nombor Kolam
-Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
-[#](https://docs-osmosis-zone.translate.goog/integrate/frontend.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#steps)Langkah-langkah
-Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
-[README.md (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
-Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
-src/config.ts
-Tambahkan Nombor Kolam di bawah LockupAbledPoolIdsdengan truenilai
-Cth,'602': true,
-Langkah ini membenarkan pengguna mengikat GAMM kumpulan ini untuk tempoh ikatan
-Tambah bekas untuk kolam di bawahExtraGaugeInPool
-Cth,'602': []
-Dalam bekas kolam, tambahkan Tolok Insentif Luaran
-Bagi setiap Tolok Insentif Luaran, sertakan:
-ID Tolok, dan
-Denominasi Token yang Diedarkan
-(mestilah denominasi 'ibc/...')
-Cth,{ gaugeId: '2127', denom: 'ibc/7A08C6F11EF0F59EB841B9F788A87EC9F2361C7D9703157EC13D940DC53031FA', },
+Prosedur ini menunjukkan cara untuk memaparkan tolok insentif tersebut pada halaman kolam sebagai ganjaran tambahan. Di bawah ialah contoh insentif luaran yang ditambahkan pada kumpulan CHEQ / OSMO.
+
+![](https://user-images.githubusercontent.com/95667791/157994437-a2a90c29-1f88-475f-afff-7c64b9060e54.png)
+
+**#Pra-syarat**
+1. Aset telah ditambahkan pada halaman Aset Osmosis Zon.
+      - Lihat: Cara Menambah Aset pada halaman [aset](https://docs.osmosis.zone/integrate/frontend.html#how-to-add-an-asset-onto-the-osmosis-assets-page) Osmosis
+2.Kolam telah dibuat
+   - Lihat: Cara Membuat [kolam kecairan](https://docs.osmosis.zone/developing/modules/spec-gamm.html#create-pool)
+3. Tolok Insentif Luaran telah dibuat
+   - Lihat: Cara Menambah Tolok Insentif Luaran pada [kolam kecairan](https://docs.osmosis.zone/developing/modules/spec-incentives.html#overview) 
+
+**#Keperluan**
+1. Butiran Tolok Insentif Luaran:
+ - ID Tolok
+ - Denominasi Token yang Diedarkan (cth, 'ibc/...')
+2. Nombor Kolam
+3. Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan memohon permintaan tarik
+
+**[#](https://docs-osmosis-zone.translate.goog/integrate/frontend.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#steps)Langkah-langkah**
+
+1. Semak dokumen [repo](https://github.com/osmosis-labs/osmosis-frontend/)papar hadapan Osmosis: 
+- [README.md ](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
+2. Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
+`src/config.ts`
+3. Tambahkan Nombor Kolam di bawah nilai ' LockupAbledPoolIdsdengan true`
+ - Contoh,'602': true,
+ - Langkah ini membenarkan pengguna mengikat GAMM kolam ini untuk tempoh ikatan
+4. Tambah bekas untuk kolam di bawah `ExtraGaugeInPool`
+ - Contoh,'602': []
+5. Dalam bekas kolam, tambahkan Tolok Insentif Luaran
+6. Bagi setiap Tolok Insentif Luaran, sertakan:
+ - ID Tolok, dan
+ - Denominasi Token yang Diedarkan
+     - (mestilah denominasi 'ibc/...')
+     - Contoh,{ gaugeId: '2127', denom: 'ibc/7A08C6F11EF0F59EB841B9F788A87EC9F2361C7D9703157EC13D940DC53031FA', },
+
 Lihat contoh di bawah
-[#](https://docs-osmosis-zone.translate.goog/integrate/frontend.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#examples)Contoh
+
+**[#](https://docs-osmosis-zone.translate.goog/integrate/frontend.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#examples)Contoh**
+
 Contoh Insentif Luaran Cheq untuk kumpulan #602, di bawah config.ts::ExtraGaugeInPool:
 
+```
 	'602': [
 		{
 			gaugeId: '2127',
@@ -557,3 +630,4 @@ Contoh Insentif Luaran Cheq untuk kumpulan #602, di bawah config.ts::ExtraGaugeI
 			denom: 'ibc/7A08C6F11EF0F59EB841B9F788A87EC9F2361C7D9703157EC13D940DC53031FA',
 		},
 	],
+```

@@ -38,98 +38,91 @@ Sila ambil maklum bahawa Osmosis akan menggunakan antara muka papar hadapan alte
 
 ### Keperluan
 
-- Chain data:
-    - RPC and REST APIs
-    - Chain id
-    - BIP44 Coin type (slip44)
-        - e.g., `coinType: 118,`
-    - bech32 prefix
-    - Cosmos SDK version
-    	- Used to determine which 'features' must be specified
-    - Gas prices
-        - The low, average, and high gas prices so users can either save on fees or expedite transactions using Keplr wallet
-    - Currencies
-    	- Staking currency (Information on the staking token of the chain)
-    	- Fee currencies (List of fee tokens accepted by the chain's validator), and
-    	- Trading currencies (All currencies that can be trading on the chain)
-- Asset data:
-    - Token Logo Image files (both .png and .svg is recommended)
-        - Note: Currently, a .png is required to be able to render on info.osmosis.zone
-        - Note: image files shall be titled exactly with the token Symbol in lowercase. E.g., for 'ATOM', title the files `atom.png` and `atom.svg`
-    - Denominations
-    	- coin minimal denomination
-    		- For normal IBC tokens:
-    			- It looks like 'ibc/...'
-			- For CW20 tokens:
-				- The minimal denomination is `cw20:<CONTRACT ADDRESS>`
-				- Will also need the CW20<>ICS20 contract address
-			- For assets originally foreign to the registering chain:
-				- The minimal denomination is the 'ibc/...' denom on the registering chain
-				- Will also need the entire IBC Transfer Path with the original denomination
-			- Coin Minimal Denomination Alias (the denomination for the smallest, indivisible unit of the token (e.g., 'uatom'))
-		- Coin denomination (the denomination for a 'whole' token (e.g., 'ATOM'))
-    - Coin decimal places (e.g., 'ATOM' can be split into micro-ATOM, hence it has 6 decimal places--1 ATOM == 1,000,000 uatom)
-    - Asset Price data, either:
-    	- CoinGecko ID (optional, but should be included if and when one exists)
-    		- Refer to the latest [CoinGecko Coins List](https://api.coingecko.com/api/v3/coins/list), or
-        - `pool:<coin minimal denomination>` (default alternative, if no CoinGecko ID exists yet)
-        	- The alternatives should only be used if there is an acceptable pool with the new asset
-        	- See: [How to Specify Asset Price Oracle on Osmosis Zone (Liquidity Pool)](https://docs.osmosis.zone/integrate/frontend.html#how-to-specify-asset-price-oracle-on-osmosis-zone-liquidity-pool)
-    - Designate IBC Connection details:
-        - Source channel (Osmosis' channel to the registering chain)
-        - Destination channel (Registering chain's channel to Osmosis) 
-- Bridge URL (only if regular IBC transfers are not possible)
-- Enough OSMO for the pool creation fee (100 OSMO) and initial liquidity of an OSMO pool (USD $1000-worth)
-- Basic understanding of GitHub, knowing how to fork, create a branch, commit changes, and submit a Pull Request
+- Data rantaian:
+   - RPC dan REST API
+   - ID rantai
+   - Jenis syiling BIP44 (slip44)
+       - contoh,`coinType: 118`,
+awalan bech32
+Versi SDK Cosmos
+Digunakan untuk menentukan 'ciri' yang mesti dinyatakan
+Harga gas
+Harga gas yang rendah, purata dan tinggi supaya pengguna boleh sama ada menjimatkan yuran atau mempercepatkan transaksi menggunakan dompet Keplr
+Mata wang
+Mata wang staking (Maklumat tentang token staking rantai)
+Mata wang yuran (Senarai token yuran yang diterima oleh pengesah rantaian), dan
+Berdagang mata wang (Semua mata wang yang boleh didagangkan pada rantaian)
+Data aset:
+Fail Imej Logo Token (kedua-dua .png dan .svg disyorkan)
+Nota: Pada masa ini, .png diperlukan untuk dapat dipaparkan pada info.osmosis.zone
+Nota: fail imej hendaklah diberi tajuk tepat dengan Simbol token dalam huruf kecil. Cth, untuk 'ATOM', tajuk fail atom.pngdanatom.svg
+Denominasi
+denominasi minimum syiling
+Untuk token IBC biasa:
+Ia kelihatan seperti 'ibc/...'
+Untuk token CW20:
+Denominasi minimum ialahcw20:<CONTRACT ADDRESS>
+Juga memerlukan alamat kontrak CW20<>ICS20
+Untuk aset yang asalnya asing kepada rantaian pendaftaran:
+Denominasi minimum ialah denom 'ibc/...' pada rantaian pendaftaran
+Juga memerlukan keseluruhan Laluan Pemindahan IBC dengan denominasi asal
+Alias ​​Denominasi Minimum Syiling (denominasi untuk unit token yang terkecil dan tidak boleh dibahagikan (cth, 'uatom'))
+Denominasi syiling (denominasi untuk token 'keseluruhan' (cth, 'ATOM'))
+Tempat perpuluhan syiling (cth, 'ATOM' boleh dibahagikan kepada mikro-ATOM, oleh itu ia mempunyai 6 tempat perpuluhan--1 ATOM == 1,000,000 uatom)
+Data Harga Aset, sama ada:
+ID CoinGecko (pilihan, tetapi harus disertakan jika dan apabila ada)
+Rujuk Senarai Syiling CoinGecko terkini  (membuka tetingkap baharu), atau
+pool:<coin minimal denomination>(alternatif lalai, jika tiada ID CoinGecko wujud lagi)
+Alternatif hanya boleh digunakan jika terdapat kumpulan yang boleh diterima dengan aset baharu
+Lihat: Cara Menentukan Oracle Harga Aset pada Zon Osmosis (Kolam Kecairan) (membuka tetingkap baharu)
+Tetapkan butiran Sambungan IBC:
+Saluran sumber (saluran Osmosis ke rantai pendaftaran)
+Saluran destinasi (Mendaftarkan saluran rantaian kepada Osmosis)
+URL jambatan (hanya jika pemindahan IBC biasa tidak boleh dilakukan)
+OSMO yang mencukupi untuk yuran penciptaan kolam (100 OSMO) dan kecairan awal kumpulan OSMO (bernilai USD $1000)
+Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
+#Langkah-langkah
+Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
+README.md (membuka tetingkap baharu)
+Semak Dokumen Keplr untuk ciri Rantaian Cadangan (membuka tetingkap baharu)
+Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
+public/assets/tokens/:
+Tambah imej logo token
+src/config.ts:
+Tambahkan Aset keIBCAssetInfos
+Pastikan anda memasukkan URL jambatan luaran jika tapak luaran diperlukan untuk menyambung kepada aset ke dan dari Osmosis
+Lihat contoh di bawah
+Tambahkan Rantaian keEmbedChainInfos: ChainInfoWithExplorer
+Sertakan RPC dan REST API yang optimum
+Pastikan anda memasukkan jenis syiling
+Pastikan anda memasukkan awalan bech32
+Pastikan anda memasukkan pegangan, yuran dan mata wang lain
+Untuk setiap mata wang, pastikan anda memasukkan Oracle Harga Aset sebagaiCoinGeckoID:
+pilih ID CoinGecko sebenar, jika ada
+jika tidak, gunakanpool:<coin minimal denom>
+Sertakan ciri - 'stargate' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.40+
+'ibc-transfer' -- mesti dinyatakan jika pemindahan IBC mengikut piawaian ICS20 telah didayakan pada rantaian
+'no-legacy-stdTx' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.43+, tetapi masih disyorkan untuk menentukan, tanpa mengira versi Cosmos SDK
+'ibc-go' -- mesti dinyatakan jika menggunakan Cosmos SDK v0.43+ dan import repositori ibc-go
+Cth,features: ['stargate', 'ibc-transfer', 'no-legacy-stdTx', 'ibc-go'],
+Sertakan langkah harga gas
+Sertakan laluan penjelajah rantai
+Pilih Mintscan, jika ada
+Nota: berhati-hati dan alih keluar sebarang tanda dolar ($) dalam URL, yang mungkin disertakan dalam URL Penjelajah dalam Pendaftaran Rantaian Cosmos
+Lihat contoh di bawah
+Sahkan deposit dan pengeluaran aset daripada pautan pementasan Cloudflare yang dihasilkan
+#Contoh
+Contoh config.ts::IBCAssetInfos:
 
-### Steps
-
-1. Review the [Osmosis Frontend Repo](https://github.com/osmosis-labs/osmosis-frontend) docs:
-    1. [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
-2. Review the [Keplr Docs for the Suggest Chain feature](https://docs.keplr.app/api/suggest-chain.html)
-3. Submit a pull request branch with necessary changes to the following:
-    - `public/assets/tokens/`:
-        - Add token logo images
-    - `src/config.ts`:
-        - Add Assets to `IBCAssetInfos`
-            - Be sure to include the external bridge URLs if an external site is required to bridge to assets to and from Osmosis
-	    - See examples below
-        - Add Chains to `EmbedChainInfos: ChainInfoWithExplorer`
-            - Include the optimal RPC and REST APIs
-            - Be sure to include coin type
-            - Be sure to include bech32 prefix
-            - Be sure to include stake, fee, and other currencies
-                - For each currency, be sure to include the Asset Price Oracle as `CoinGeckoID:`
-                	- opt for a real CoinGecko ID, if one exists
-                	- otherwise, use `pool:<coin minimal denom>`
-            - Include features
-            		- 'stargate' -- must be specified if using Cosmos SDK v0.40+
-    			- 'ibc-transfer' -- must be specified if IBC transfers following the ICS20 standard have been enabled on the chain
-    			- 'no-legacy-stdTx' -- must be specified if using Cosmos SDK v0.43+, but still recommended to specify, regardless of Cosmos SDK version
-    			- 'ibc-go' -- must be specified if using Cosmos SDK v0.43+, and import the ibc-go repository
-    			- E.g., `features: ['stargate', 'ibc-transfer', 'no-legacy-stdTx', 'ibc-go'],`
-            - Include gas price step
-            - Include chain explorer path
-                - Opt for Mintscan, if available
-                - Note: watch out for and remove any dollar sign ($) in the URL, which may be included in the Explorer URL in the Cosmos Chain Registry
-	    - See examples below
-3. Validate the deposit and withdrawal of the asset(s) from the generated Cloudflare staging link
-
-### Examples
-
-Examples of config.ts::IBCAssetInfos:
--  ATOM, a native token from Cosmos Hub:
-```
+ATOM, token asli daripada Cosmos Hub:
     {
         counterpartyChainId: 'cosmoshub-4',
         sourceChannelId: 'channel-0',
         destChannelId: 'channel-141',
         coinMinimalDenom: 'uatom',
     },
-```
-- NETA, a CW20 token from Juno:
-    - Note: *channel-42* is Osmosis' channel to Juno for native Juno assets, but channel-169 is Osmosis' channel to this CW20<>ICS20 contract on Juno, which currently accomodates NETA, MARBLE, BLOCK, HOPE, RACOON, and potentially other CW20 tokens in the future 
-```
+NETA, token CW20 daripada Juno:
+Nota: saluran-42 ialah saluran Osmosis kepada Juno untuk aset Juno asli, tetapi saluran-169 ialah saluran Osmosis kepada kontrak CW20<>ICS20 pada Juno ini, yang pada masa ini memuatkan NETA, MARBLE, BLOCK, HOPE, RACOON, dan kemungkinan lain Token CW20 pada masa hadapan
     {
         counterpartyChainId: 'juno-1',
         sourceChannelId: 'channel-169',
@@ -137,11 +130,9 @@ Examples of config.ts::IBCAssetInfos:
         coinMinimalDenom: 'cw20:juno168ctmpyppk90d34p3jjy658zf5a5l3w8wk35wht6ccqj4mr0yv8s4j5awr',
         ics20ContractAddress: 'juno1v4887y83d6g28puzvt8cl0f3cdhd3y6y9mpysnsp3k8krdm7l6jqgm0rkn',
     },
-```
-- PSTAKE, an ICS20 token originating from Gravity Bridge chain, transfered through Persistence chain, and finally coming to Osmosis (i.e., not directly to Osmosis from Gravity Bridge):
-    - Note: *channel-38* is Persistence chain's channel to Gravity bridge
-    - Note: *gravity0xfB5...006* is Gravity Chain's denomination of PSTAKE (originally from Ethereum)
-```
+PSTAKE, token ICS20 yang berasal daripada rantaian Jambatan Graviti, dipindahkan melalui rantaian Kegigihan, dan akhirnya datang ke Osmosis (iaitu, tidak terus ke Osmosis dari Jambatan Graviti):
+Nota: saluran-38 ialah saluran rantaian Kegigihan ke jambatan Graviti
+Nota: gravity0xfB5...006 ialah denominasi Gravity Chain bagi PSTAKE (berasal dari Ethereum)
     {
         counterpartyChainId: 'core-1',
         sourceChannelId: 'channel-4',
@@ -149,9 +140,7 @@ Examples of config.ts::IBCAssetInfos:
         coinMinimalDenom: 'ibc/A6E3AF63B3C906416A9AF7A556C59EA4BD50E617EFFE6299B99700CCB780E444',
         ibcTransferPathDenom: 'transfer/channel-38/gravity0xfB5c6815cA3AC72Ce9F5006869AE67f18bF77006',
     },
-```
-- INJ, the staking and fee token for Injective chain. Injective uses an external site to bridge tokens between Injective Chain and Osmosis, thus we specifiy a custom deposit and withdraw URL override:
-```
+INJ, token pertaruhan dan yuran untuk rantaian Injektif. Injektif menggunakan tapak luaran untuk merapatkan token antara Rantaian Injektif dan Osmosis, oleh itu kami menentukan deposit tersuai dan menarik balik penggantian URL:
 {
 	counterpartyChainId: 'injective-1',
 	sourceChannelId: 'channel-122',
@@ -160,12 +149,8 @@ Examples of config.ts::IBCAssetInfos:
 	depositUrlOverride: 'https://hub.injective.network/bridge/?destination=osmosis&origin=injective&token=inj',
 	withdrawUrlOverride: 'https://hub.injective.network/bridge/?destination=injective&origin=osmosis&token=inj',
 },
-```
+Contoh config.ts::EmbedChainInfos: ChainInfoWithExplorer: - Rantaian Juno, dengan aset asli JUNO disenaraikan sebagai pegangan, yuran dan token mata wang. - Nota: Aset CW20 mempunyai simbol aset yang dilampirkan pada alamat kontrak sebagai coinMinimalDenom.
 
-Example of config.ts::EmbedChainInfos: ChainInfoWithExplorer:
-	- Juno chain, with native asset JUNO listed as a stake, fee, and currency token.
-	- Note: CW20 assets have a the asset symbol appended to the contract address as the coinMinimalDenom.
-```
 {
 	rpc: 'https://rpc-juno.keplr.app',
 	rest: 'https://lcd-juno.keplr.app',
@@ -226,59 +211,46 @@ Example of config.ts::EmbedChainInfos: ChainInfoWithExplorer:
 	features: ['stargate', 'ibc-transfer'],
 	explorerUrlToTx: 'https://www.mintscan.io/juno/txs/{txHash}',
 },
-```
+#Cara Menambah Kolam pada Halaman Perdagangan Osmosis
+#Tujuan
+Penghala halaman Perdagangan Zon Osmosis melihat set kumpulan terhad untuk memilih kumpulan 'terbaik' berdasarkan kumpulan atau laluan yang menawarkan harga spot terbaik pada nilai dagangan $0. Ia tidak mengubah mengambil kira yuran slip atau swap semasa penghalaan, jadi adalah penting untuk hanya memasukkan kumpulan dengan yuran swap yang agak rendah (biasanya 0.2-0.3%) dan kecairan yang tinggi. Jika kecairan rendah, maka dagangan bernilai tinggi boleh menghadapi gelinciran yang sangat tinggi, walaupun terdapat laluan gelinciran rendah.
 
+Contohnya, Pool 562 LUNA/UST mempunyai kecairan yang tinggi, tetapi juga dikenakan yuran swap sebanyak 0.535%. Sementara itu, laluan multihop alternatif juga wujud; kumpulan 560 OSMO/UST dan 561 OSMO/LUNA juga mempunyai kecairan yang tinggi, dan kedua-duanya hanya mempunyai yuran swap 0.2%. Oleh kerana multihop dengan (0.2% + 0.2%) = 0.4% jumlah yuran swap dikenakan yuran swap yang lebih rendah daripada Pool 562 (pada 0.535%), multihop lebih diutamakan. Hanya dalam kes yang melampau, kegelinciran melalui multihop lebih tinggi, dan dalam hampir setiap kes, multihop akan menawarkan tawaran yang lebih baik kepada peniaga. Oleh itu, kami tidak memasukkan Pool 562 pada halaman Trade.
 
-## How to Add a Pool to the Osmosis Trade Page
-
-### Purpose
-
-The Osmosis Zone Trade page router looks at a limited set of pools to choose the 'best' pool based on which pool or route offers the best spot price at $0 trade value. It does not change take slippage or swap fee into account when routing, so it's important to only include pools with a reasonably low swap fee (usually 0.2-0.3%), and high liquiditiy. If the liquidity is low, then high value trades could face extremely high slippage, even though low slippage routes exist.
-
-For example, Pool 562 LUNA/UST has high liquidity, but also incurs 0.535% swap fee. Meanwhile, an alternative multihop route also exists; pools 560 OSMO/UST and 561 OSMO/LUNA also have high liquidity, and both have only 0.2% swap fee. Because the multihop with (0.2% + 0.2%) = 0.4% total swap fee incurs a lower swap fee than Pool 562 (at 0.535%), the multihop is preferred. Only in extreme cases would the slippage through the multihop be higher, and so in virtually every case, the multihop will offer thae better deal to the trader. Therefore, we do not include Pool 562 on the Trade page.   
-
-### Prerequisites
-
-- All assets in the pool(s) have been added to the Osmosis Assets page (or else a co-requisite)
-	- See: [How to Add Assets onto the Osmosis Assets Page](https://docs.osmosis.zone/integrate/frontend.html#how-to-add-an-asset-onto-the-osmosis-assets-page)
-- Pool has been created
-	- See: [How to create a Liquidity Pool](https://docs.osmosis.zone/developing/modules/spec-gamm.html#create-pool)
-- Pool is acceptable
-	- The criteria for acceptable pools are *roughly* as follows:
-		- Contains only 2 tokens
-		- Contains a common Base Asset (i.e., OSMO, ATOM, or UST)
-		- 50/50 weighting
-		- 0% exit fee
-		- No future governor (set to blank (""))
-		- 0.2-0.3% swap fee
-		- Sufficient liquidity (at least USD $1000-worth)
-
-### Requirements
-
-- Pool details:
-	- Pool number
-	- Pool assets
-		- Asset minimal denomination
-		- Asset IBC transfer path
-- Basic understanding of GitHub, knowing how to fork, create a branch, commit changes, and submit a Pull Request
-
-### Steps
-
-1. Review the [Osmosis Frontend Repo](https://github.com/osmosis-labs/osmosis-frontend/tree/frontier) docs:
-    1. [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
-2. Submit a pull request branch with necessary changes to the following:
-	1. `src/stores/root.ts`:
-		- Add asset pairs to `GammSwapManager`
-			- Order doesn't matter
-			- Note: for CW20 tokens, the minimal denomination is used. I.E., the original token contract is used, not the CW20-ICS20 contract 
-			- Note: for IBC mutlihop tokens, all IBC transfer details are required
-			- See examples below
-
-### Examples
-
-- Pool 1:
-	- This pool will be considered by the router when trading between OSMO and ATOM
-```
+#Prasyarat
+Semua aset dalam kumpulan telah ditambahkan pada halaman Aset Osmosis (atau syarat bersama)
+Lihat: Cara Menambah Aset pada Halaman Aset Osmosis (membuka tetingkap baharu)
+Kolam telah dibuat
+Lihat: Cara membuat Kolam Kecairan (membuka tetingkap baharu)
+Kolam renang boleh diterima
+Kriteria untuk kolam yang boleh diterima adalah lebih kurang seperti berikut:
+Hanya mengandungi 2 token
+Mengandungi Aset Asas biasa (iaitu, OSMO, ATOM atau UST)
+pemberat 50/50
+0% bayaran keluar
+Tiada gabenor masa depan (ditetapkan kepada kosong (""))
+0.2-0.3% yuran pertukaran
+Kecairan yang mencukupi (sekurang-kurangnya bernilai USD $1000)
+#Keperluan
+Butiran kolam:
+Nombor kolam
+Aset kolam
+Aset denominasi minimum
+Laluan pemindahan IBC aset
+Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
+#Langkah-langkah
+Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
+README.md (membuka tetingkap baharu)
+Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
+src/stores/root.ts:
+Tambahkan pasangan aset keGammSwapManager
+Pesanan tidak penting
+Nota: untuk token CW20, denominasi minimum digunakan. IE, kontrak token asal digunakan, bukan kontrak CW20-ICS20
+Nota: untuk token mutlihop IBC, semua butiran pemindahan IBC diperlukan
+Lihat contoh di bawah
+#Contoh
+Kolam 1:
+Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan ATOM
 {
 	poolId: '1',
 	currencies: [
@@ -294,10 +266,8 @@ For example, Pool 562 LUNA/UST has high liquidity, but also incurs 0.535% swap f
 		},
 	],
 },
-```
-- Pool 631:
-	- This pool will be considered by the router when trading between OSMO and NETA, a foreign CW20 token
-```
+Kolam 631:
+Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan NETA, token CW20 asing
 {
 	poolId: '631',
 	currencies: [
@@ -316,10 +286,8 @@ For example, Pool 562 LUNA/UST has high liquidity, but also incurs 0.535% swap f
 		},
 	],
 },
-```
-- Pool 648:
-	- This pool will be considered by the router when trading between OSMO and PSTAKE, an IBC-multihop token
-```
+Kolam 648:
+Kumpulan ini akan dipertimbangkan oleh penghala apabila berdagang antara OSMO dan PSTAKE, token IBC-multihop
 {
 	poolId: '648',
 	currencies: [
@@ -341,60 +309,48 @@ For example, Pool 562 LUNA/UST has high liquidity, but also incurs 0.535% swap f
 		},
 	],
 },
-```
+#Cara Menentukan Oracle Harga Aset pada Zon Osmosis (Kolam Kecairan)
+#Tujuan
+Prosedur ini akan menyediakan mekanisme penetapan harga aset lalai untuk aset menunjukkan harganya di seluruh Zon Osmosis. Jika suapan Harga CoinGecko wujud, pilih untuk menggunakannya (Lihat: Cara Menentukan Oracle Harga Aset pada Zon Osmosis (CoinGecko)  (membuka tetingkap baharu)). Mekanisme penetapan harga ini berfungsi dengan mengambil harga spot semasa aset daripada kumpulan dengan Aset pada harga yang diketahui. Sebagai contoh, kita mungkin tidak mengetahui harga syiling Foo secara langsung, tetapi kita boleh mengandaikan ia adalah harga, katakan, $2.00 dengan melihat bahawa ia didagangkan pada 1 FOO setiap 2 UST dalam kumpulan FOO/UST.
 
-## How to Specify Asset Price Oracle on Osmosis Zone (Liquidity Pool)
-
-### Purpose
-
-This procedure will set up the default asset pricing mechanism for an asset to show its price throughout Osmosis Zone. If a CoinGecko Price feed exists, opt to use that instead (See: [How to Specify Asset Price Oracle on Osmosis Zone (CoinGecko)](https://docs.osmosis.zone/integrate/frontend.html#how-to-specify-asset-price-oracle-on-osmosis-zone-coingecko)). This pricing mechanism works by fetching the current spot price of the asset from a pool with an Asset of a known price. For exampe, we might not know the price of Foo coin directly, but we can assume it's price of, say, $2.00 by seeing that it's trading at 1 FOO per 2 UST in the FOO/UST pool.
-
-### Pre-requisites
-
-- Asset is in a Pool
-	- See: [How to create a Liquidity Pool](https://docs.osmosis.zone/developing/modules/spec-gamm.html#create-pool)
-- Pool containing Asset is acceptable
-	- The criteria for 'acceptable' pools are *roughly* as follows:
-		- Contains only 2 tokens
-		- Contains a common Base Asset (i.e., OSMO, ATOM, or UST)
-		- 50/50 weighting
-		- 0% exit fee
-		- No future governor (set to blank (""))
-		- 0.2-0.3% swap fee
-		- Sufficient liquidity (at least USD $1000-worth)
-
-### Requirements
-
-- Pool details
-	- Number (Pool ID)
-	- Assets
-		- coin minimal denomination
-		- source channel(s) (if Asset is foreign)
-- Basic understanding of GitHub, knowing how to fork, create a branch, commit changes, and submit a Pull Request
-
-### Steps
-
-1. Review the [Osmosis Frontend Repo](https://github.com/osmosis-labs/osmosis-frontend/tree/frontier) docs:
-    1. [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
-2. Submit a pull request branch with necessary changes to the following:
-	- `src/stores/root.ts`
-		- Specify pool under `RootStore::constructor::priceStore::queriesStore`
-			- `alternativeCoinId: 'pool:<minimal coin denom>'`
-			- `poolID: '<pool number>',`
-			- `spotPriceSourceDenom: <asset of known price::coin minimal denomination>`
-			- `spotPriceDestDenom: <asset of unknown price::coin minimal denomination>`
-			- `destCoinId: 'osmosis'`
-			- See examples below
-	- `src/config.ts`
-		- Add the alternative coin Id under each specification of the Asset within `EmbedChainInfos: ChainInfoWithExplorer`
-			- E.g., `coinGeckoId: 'pool:ugraviton'`
-			- Note that many assets are listed as a staking currency, a fee payment currency, and as a trading currency for a chain; the coin Id should be added to each listing of the asset
-			- See example below
-
-### Examples
-
-- Pool 1:
-```
+#Pra-syarat
+Aset berada dalam Kolam
+Lihat: Cara membuat Kolam Kecairan (membuka tetingkap baharu)
+Kolam yang mengandungi Aset boleh diterima
+Kriteria untuk kumpulan 'boleh diterima' adalah kira- kira seperti berikut:
+Hanya mengandungi 2 token
+Mengandungi Aset Asas biasa (iaitu, OSMO, ATOM atau UST)
+pemberat 50/50
+0% bayaran keluar
+Tiada gabenor masa depan (ditetapkan kepada kosong (""))
+0.2-0.3% yuran pertukaran
+Kecairan yang mencukupi (sekurang-kurangnya bernilai USD $1000)
+#Keperluan
+Butiran kolam
+Nombor (ID Kolam)
+Aset
+denominasi minimum syiling
+saluran sumber (jika Aset asing)
+Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
+#Langkah-langkah
+Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
+README.md (membuka tetingkap baharu)
+Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
+src/stores/root.ts
+Nyatakan kolam di bawahRootStore::constructor::priceStore::queriesStore
+alternativeCoinId: 'pool:<minimal coin denom>'
+poolID: '<pool number>',
+spotPriceSourceDenom: <asset of known price::coin minimal denomination>
+spotPriceDestDenom: <asset of unknown price::coin minimal denomination>
+destCoinId: 'osmosis'
+Lihat contoh di bawah
+src/config.ts
+Tambahkan Id syiling alternatif di bawah setiap spesifikasi Aset dalamEmbedChainInfos: ChainInfoWithExplorer
+Cth,coinGeckoId: 'pool:ugraviton'
+Ambil perhatian bahawa banyak aset disenaraikan sebagai mata wang yang dipertaruhkan, mata wang pembayaran yuran dan sebagai mata wang dagangan untuk rantaian; Id syiling hendaklah ditambahkan pada setiap penyenaraian aset
+Lihat contoh di bawah
+#Contoh
+Kolam 1:
 {
 	alternativeCoinId: 'pool:uosmo',
 	poolId: '1',
@@ -402,10 +358,8 @@ This procedure will set up the default asset pricing mechanism for an asset to s
 	spotPriceDestDenom: DenomHelper.ibcDenom([{ portId: 'transfer', channelId: 'channel-0' }], 'uatom'),
 	destCoinId: 'cosmos',
 },
-```
-- Pool 631:
-	- This pool contains a foreign CW20 token. Note how `cw20:` prefixes the contract address.
-```
+Kolam 631:
+Kolam ini mengandungi token CW20 asing. Perhatikan cara cw20:awalan alamat kontrak.
 {
 	alternativeCoinId: 'pool:neta',
 	poolId: '631',
@@ -416,10 +370,8 @@ This procedure will set up the default asset pricing mechanism for an asset to s
 	spotPriceDestDenom: 'uosmo',
 	destCoinId: 'osmosis',
 },
-```
-- Pool 648:
-	- This pool contains an IBC-multihop token. Note how all transfer paths are included.
-```
+Kolam 648:
+Kolam ini mengandungi token IBC-multihop. Perhatikan bagaimana semua laluan pemindahan disertakan.
 {
 	alternativeCoinId: 'pool:pstake',
 	poolId: '648',
@@ -433,13 +385,11 @@ This procedure will set up the default asset pricing mechanism for an asset to s
 	spotPriceDestDenom: 'uosmo',
 	destCoinId: 'osmosis',
 },
-```
+Contoh config.ts::EmbedChainInfos: ChainInfoWithExplorer:
 
-Example of config.ts::EmbedChainInfos: ChainInfoWithExplorer:
-- Umee chain info:
-	- Note that `coinGeckoId: 'pool:uumee',` is specified three times, once under each listing of the currency
-	- Note: once UMEE gets a listing and live price feed on CoinGecko, the values here should then be replaced with the CoinGeckoID, e.g., `coingGeckoId: 'umee'`  
-```
+Maklumat rantaian Umee:
+Perhatikan yang coinGeckoId: 'pool:uumee',dinyatakan tiga kali, sekali di bawah setiap penyenaraian mata wang
+Nota: sebaik sahaja UMEE mendapat penyenaraian dan suapan harga langsung di CoinGecko, nilai di sini kemudiannya harus digantikan dengan CoinGeckoID, cth,coingGeckoId: 'umee'
 {
 	rpc: 'https://rpc.aphrodite.main.network.umee.cc',
 	rest: 'https://api.aphrodite.main.network.umee.cc',
@@ -477,43 +427,30 @@ Example of config.ts::EmbedChainInfos: ChainInfoWithExplorer:
 	features: ['stargate', 'ibc-transfer', 'no-legacy-stdTx'],
 	explorerUrlToTx: 'https://www.mintscan.io/umee/txs/{txHash}',
 },
-```
+#Cara Menentukan Oracle Harga Aset pada Zon Osmosis (CoinGecko)
+#Tujuan
+Prosedur ini akan mengemas kini oracle harga untuk aset itu untuk menggunakan nilai CoinGecko untuk paparan di Zon Osmosis. Ini lebih disukai daripada mekanisme oracle harga lalai. Jika tiada suapan harga CoinGecko untuk aset tersebut, kami masih boleh menggunakan kaedah alternatif (Lihat: Cara Menentukan Harga Aset Oracle pada Zon Osmosis (Kolam Kecairan)  (membuka tetingkap baharu)).
 
-
-## How to Specify Asset Price Oracle on Osmosis Zone (CoinGecko)
-
-### Purpose
-
-This procedure will update the price oracle for the asset to instead use it's CoinGecko value for display on Osmosis Zone. This is preferred over the default price oracle mechanism. If there no CoinGecko price feed for the asset, we can still use the alternative method (See: [How to Specify Asset Price Oracle on Osmosis Zone (Liquidity Pool)](https://docs.osmosis.zone/integrate/frontend.html#how-to-specify-asset-price-oracle-on-osmosis-zone-liquidity-pool)).
-
-### Pre-requisites
-
-- Asset has been added to the Osmosis Assets page
-	- See: [How to Add Assets onto the Osmosis Assets Page](https://docs.osmosis.zone/integrate/frontend.html#how-to-add-an-asset-onto-the-osmosis-assets-page)
-- Assets listed on CoinGecko (optional)
-    - See: [How to enlist assets onto CoinGecko](https://docs.osmosis.zone/integrate/registration.html#how-to-enlist-an-asset-onto-coingecko)
-- Asset has a working price feed on CoinGecko
-
-### Requirements
-
-- Asset CoinGecko ID
-	- Refer to the latest [CoinGecko Coins List](https://api.coingecko.com/api/v3/coins/list)
-- Basic understanding of GitHub, knowing how to fork, create a branch, commit changes, and submit a Pull Request
-
-### Steps
-
-1. Review the [Osmosis Frontend Repo](https://github.com/osmosis-labs/osmosis-frontend/tree/frontier) docs:
-    1. [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
-2. Submit a pull request branch with necessary changes to the following:
-	- `src/config.ts`
-		- Add the asset CoinGecko ID under each specification of the Asset within `EmbedChainInfos: ChainInfoWithExplorer`
-			- E.g., `coinGeckoId: 'juno-network'`
-			- Note that many assets are listed as a staking currency, a fee payment currency, and as a trading currency for a chain; the coin Id should be added to each listing of the asset
-			- See example below
-
-### Example
-
-```
+#Pra-syarat
+Aset telah ditambahkan pada halaman Aset Osmosis
+Lihat: Cara Menambah Aset pada Halaman Aset Osmosis (membuka tetingkap baharu)
+Aset yang disenaraikan di CoinGecko (pilihan)
+Lihat: Cara untuk mendapatkan aset ke CoinGecko (membuka tetingkap baharu)
+Aset mempunyai suapan harga yang berfungsi pada CoinGecko
+#Keperluan
+ID CoinGecko Aset
+Rujuk [Senarai Syiling CoinGecko terkini (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://api.coingecko.com/api/v3/coins/list)
+Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
+#Langkah-langkah
+Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
+README.md (membuka tetingkap baharu)
+Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
+src/config.ts
+Tambahkan ID CoinGecko aset di bawah setiap spesifikasi Aset dalamEmbedChainInfos: ChainInfoWithExplorer
+Cth,coinGeckoId: 'juno-network'
+Ambil perhatian bahawa banyak aset disenaraikan sebagai mata wang yang dipertaruhkan, mata wang pembayaran yuran dan sebagai mata wang dagangan untuk rantaian; Id syiling hendaklah ditambahkan pada setiap penyenaraian aset
+Lihat contoh di bawah
+#Contoh
 {
 	rpc: 'https://rpc-juno.keplr.app',
 	rest: 'https://lcd-juno.keplr.app',
@@ -569,59 +506,47 @@ This procedure will update the price oracle for the asset to instead use it's Co
 	features: ['stargate', 'ibc-transfer'],
 	explorerUrlToTx: 'https://www.mintscan.io/juno/txs/{txHash}',
 },
-```
+#Cara Menambah Tolok Insentif Luaran pada Halaman Kolam Osmosis
+#Tujuan
+Projek tanpa kebenaran boleh menambah tolok insentif luaran untuk kedudukan LP terikat. Untuk mengetahui lebih lanjut mengenai Insentif Perlombongan Kecairan luaran, lihat Insentif Perlombongan Kecairan: Insentif Luaran  (membuka tetingkap baharu).
 
+Prosedur ini mengarahkan cara untuk memaparkan tolok insentif tersebut pada halaman kolam sebagai ganjaran tambahan. Ditunjukkan di bawah ialah contoh insentif luaran yang ditambahkan pada kumpulan CHEQ / OSMO.
 
-## How to Add External Incentive Gauges onto the Osmosis Pools Page
+imej
 
-### Purpose
+#Pra-syarat
+Aset telah ditambahkan pada halaman Aset Zon Osmosis
+Lihat: Cara Menambah Aset pada halaman Aset Osmosis (membuka tetingkap baharu)
+Kolam telah dibuat
+Lihat: Cara Membuat Kolam Kecairan (membuka tetingkap baharu)
+Tolok Insentif Luaran telah dibuat
+Lihat: Cara Menambah Tolok Insentif Luaran pada Kolam Kecairan (membuka tetingkap baharu)
+#Keperluan
+Butiran Tolok Insentif Luaran:
+ID Tolok
+Denominasi Token yang Diedarkan (cth, 'ibc/...')
+Nombor Kolam
+Pemahaman asas tentang GitHub, mengetahui cara membuat garpu, membuat cawangan, melakukan perubahan dan menyerahkan Permintaan Tarik
+[#](https://docs-osmosis-zone.translate.goog/integrate/frontend.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#steps)Langkah-langkah
+Semak Repo Osmosis Frontend  (membuka tetingkap baharu)dokumen:
+[README.md (membuka tetingkap baharu)](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
+Serahkan cawangan permintaan tarik dengan perubahan yang diperlukan kepada yang berikut:
+src/config.ts
+Tambahkan Nombor Kolam di bawah LockupAbledPoolIdsdengan truenilai
+Cth,'602': true,
+Langkah ini membenarkan pengguna mengikat GAMM kumpulan ini untuk tempoh ikatan
+Tambah bekas untuk kolam di bawahExtraGaugeInPool
+Cth,'602': []
+Dalam bekas kolam, tambahkan Tolok Insentif Luaran
+Bagi setiap Tolok Insentif Luaran, sertakan:
+ID Tolok, dan
+Denominasi Token yang Diedarkan
+(mestilah denominasi 'ibc/...')
+Cth,{ gaugeId: '2127', denom: 'ibc/7A08C6F11EF0F59EB841B9F788A87EC9F2361C7D9703157EC13D940DC53031FA', },
+Lihat contoh di bawah
+[#](https://docs-osmosis-zone.translate.goog/integrate/frontend.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#examples)Contoh
+Contoh Insentif Luaran Cheq untuk kumpulan #602, di bawah config.ts::ExtraGaugeInPool:
 
-Projects can permissionlessly add external incentive gauges for bonded LP positions. To learn more about external Liquidity Mining Incentives, see [Liquidity Mining Incentives: External Incentives](https://docs.osmosis.zone/integrate/incentives.html#external-incentives).
-
-This procedure instructs how to display those incentive gauges on a pool's page as extra rewards. Shown below is an example of external incentives added to the CHEQ / OSMO pool.
-
-![image](https://user-images.githubusercontent.com/95667791/157994437-a2a90c29-1f88-475f-afff-7c64b9060e54.png)
-
-### Pre-requisites
-
-- Asset has been added to the Osmosis Zone Assets page
-	- See: [How to Add an Asset onto the Osmosis Assets page](https://docs.osmosis.zone/integrate/frontend.html#how-to-add-an-asset-onto-the-osmosis-assets-page)
-- Pool has been created
-	- See: [How to Create a Liquidity Pool](https://docs.osmosis.zone/developing/modules/spec-gamm.html#create-pool)
-- External Incentive Gauge(s) have been created
-	- See: [How to Add an External Incentive Gauge to a Liquidity Pool](https://docs.osmosis.zone/developing/modules/spec-incentives.html#overview)
-
-### Requirements
-
-- External Incentive Gauge(s) details:
-	- Gauge ID
-	- Destributed Token Denomination (e.g., 'ibc/...')
-	- Pool Number
-- Basic understanding of GitHub, knowing how to fork, create a branch, commit changes, and submit a Pull Request
-
-### Steps
-
-1. Review the [Osmosis Frontend Repo](https://github.com/osmosis-labs/osmosis-frontend/) docs:
-    1. [README.md](https://github.com/osmosis-labs/osmosis-frontend/blob/master/README.md)
-2. Submit a pull request branch with necessary changes to the following:
-	- `src/config.ts`
-		- Add the Pool Number under `LockupAbledPoolIds` with a `true` value
-			- E.g., `'602': true,`
-			- This steps permits users to bond their GAMM of this pool for a bonding duration
-		- Add a container for the pool under `ExtraGaugeInPool`
-			- E.g., `'602': []`
-			- Within the pool container, add the External Incentive Gauges
-				- For each External Incentive Gaugue, include:
-					- Gauge ID, and
-					- Destributed Token Denomination
-						- (must be the 'ibc/...' denomination)
-					- E.g., `{ gaugeId: '2127', denom: 'ibc/7A08C6F11EF0F59EB841B9F788A87EC9F2361C7D9703157EC13D940DC53031FA', },`
-			- See example below
-
-### Examples
-
-Example of Cheq External Incentives for pool #602, under config.ts::ExtraGaugeInPool:
-```
 	'602': [
 		{
 			gaugeId: '2127',
@@ -632,4 +557,3 @@ Example of Cheq External Incentives for pool #602, under config.ts::ExtraGaugeIn
 			denom: 'ibc/7A08C6F11EF0F59EB841B9F788A87EC9F2361C7D9703157EC13D940DC53031FA',
 		},
 	],
-```

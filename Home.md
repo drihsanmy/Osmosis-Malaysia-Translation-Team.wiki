@@ -41,7 +41,7 @@ Source: https://docs.osmosis.zone/
 | [Integrate Home > Airdrop Guide](https://docs.osmosis.zone/integrate/airdrops.html)   | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Perumah-Intergrasi-Panduan-Airdrop)     |
 | [Integrate Home > Registration](https://docs.osmosis.zone/integrate/registration.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Pendaftaran)     |
 | [Integrate Home > Liquidity](https://docs.osmosis.zone/integrate/liquidity.html)     | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Kecairan)    |
-| [Integrate Home > Liquidity Mining Incentives](https://docs.osmosis.zone/integrate/incentives.html#external-incentives)   | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Insentif-Pelombong-Kecairan)    |
+| [Integrate Home > Liquidity Mining Incentives](https://docs.osmosis.zone/integrate/incentives.html#external-incentives)   | Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Insentif-Pelombong-Kecairan)    |
 | [Integrate Home > Osmosis Zone Front End](https://docs.osmosis.zone/integrate/frontend.html)   | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Papar-Hadapan-Osmosis-Zone)     |
 | [Integrate Home > Marketing](https://docs.osmosis.zone/integrate/marketing.html#co-sponsored-twitter-competition)   | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Integrasi-:-Pemasaran)     |
 

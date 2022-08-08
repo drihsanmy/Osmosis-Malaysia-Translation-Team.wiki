@@ -11,7 +11,6 @@ Source: https://docs.osmosis.zone/
 
 | Chapter | Status | Translated Doc Link |
 | -------- | -------- | -------- |
-| [History of Changes](https://docs.osmosis.zone/history-and-changes.html)     | Not Done     | [Link ]
 | [History of Changes](https://docs.osmosis.zone/history-and-changes.html)     | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Sejarah-Perubahan)    |
 | [Awesome Osmosis ](https://docs.osmosis.zone/awesome/)   | Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Osmosis-yang-Hebat)    |
 | [Introduction](https://docs.osmosis.zone/overview/)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pengenalan)     |

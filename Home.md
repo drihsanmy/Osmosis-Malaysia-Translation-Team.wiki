@@ -9,7 +9,7 @@ This wiki was initiated by [KingCrypto](https://web.kingcrypto.one/p/about-me.ht
 
 Source: https://docs.osmosis.zone/
 
-| Chapter | Status | Translated Doc Link |
+| No.| Chapter | Status | Translated Doc Link |
 | -------- | -------- | -------- |
 | [History of Changes](https://docs.osmosis.zone/history-and-changes.html)     | Not Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Sejarah-Perubahan)    |
 | [Awesome Osmosis ](https://docs.osmosis.zone/awesome/)   | Done     | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Osmosis-yang-Hebat)    |

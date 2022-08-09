@@ -39,6 +39,10 @@ Source: https://docs.osmosis.zone/
 | [~~Developer Home > Osmosis Web Interface~~](https://docs.osmosis.zone/developing/web-dev-guide.html#install-global-dependencies)    | REMOVED     | -|
 | [Infrastructure ](https://docs.osmosis.zone/infra/)    | Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Infrastruktur)  |
 | [Infrastructure > Single Node RPC setup ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
+| [Infrastructure > Single Node RPC setup with floating IP ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
+| [Infrastructure > Single Node RPC setup with monitor alerts ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
+| [Infrastructure > Load Balanced RPC setup ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
+| [Infrastructure > Load Balanced RPC with alerts ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
 | [Validating ](https://docs.osmosis.zone/validators/)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan)     |
 | [Validating Home > Validating On Testnet](https://docs.osmosis.zone/validators/validating-testnet.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Testnet)     |
 | [Validating Home > Validating On Mainnet ](https://docs.osmosis.zone/validators/validating-mainnet.html#synced-node)   | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Mainnet)     |

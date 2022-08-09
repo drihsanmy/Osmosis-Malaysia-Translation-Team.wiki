@@ -1,5 +1,6 @@
 Sejarah Perubahan
 Ini ialah sejarah perubahan kepada repositori Osmosis.
+
 **[#](https://docs-osmosis-zone.translate.goog/history-and-changes.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#v7-0-2-carbon-feb-28-2022-height-3401000)v7.0.2 (Karbon) - 28 Feb 2022 - Ketinggian 3401000**
 
 Kemas kini Carbon ialah kemas kini yang penting kepada Osmosis. Ia memperkenalkan dua modul baharu, [Superfluid](https://github.com/osmosis-labs/osmosis/tree/main/x/superfluid), dan [Permissioned CosmWasm](https://github.com/CosmWasm/wasmd/). Ia juga memperkenalkan sejumlah besar penambahbaikan kepada modul kekunci.

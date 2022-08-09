@@ -38,6 +38,7 @@ Source: https://docs.osmosis.zone/
 | [Develop > Performance & Profiling](https://docs.osmosis.zone/developing/performance/main.html#profiling-with-pprof) | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Prestasi-dan-Pemprofilan)     |
 | [~~Developer Home > Osmosis Web Interface~~](https://docs.osmosis.zone/developing/web-dev-guide.html#install-global-dependencies)    | REMOVED     | -|
 | [Infrastructure ](https://docs.osmosis.zone/infra/)    | Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Infrastruktur)  |
+| [Infrastructure > Single Node RPC setup ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
 | [Validating ](https://docs.osmosis.zone/validators/)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan)     |
 | [Validating Home > Validating On Testnet](https://docs.osmosis.zone/validators/validating-testnet.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Testnet)     |
 | [Validating Home > Validating On Mainnet ](https://docs.osmosis.zone/validators/validating-mainnet.html#synced-node)   | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Mengesahkan-:-Mengesahkan-di-Mainnet)     |

@@ -35,7 +35,7 @@ Source: https://docs.osmosis.zone/
 | [Develop > Asset Info](https://docs.osmosis.zone/developing/assets/asset-info.html)     | Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Info-Aset)     |
 | [Develop > Basic Key Management](https://docs.osmosis.zone/developing/keys/keys-cli.html#create-a-new-key)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Asas-Pengurusan-Kunci)     |
 | [Develop > Osmosis Frontend](https://docs.osmosis.zone/developing/web-dev-guide.html#development)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Papar-Hadapan-Osmosis)     |
-| [Develop > Guides](https://docs.osmosis.zone/developing/guides/structure/transaction.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Panduan)     |
+| [Develop > Guides](https://docs.osmosis.zone/developing/guides/structure/transaction.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Panduan)     |
 | [Infrastructure ](https://docs.osmosis.zone/infra/)    | Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Infrastruktur)  |
 | [Infrastructure > Single Node RPC setup ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
 | [Infrastructure > Single Node RPC setup with floating IP ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |

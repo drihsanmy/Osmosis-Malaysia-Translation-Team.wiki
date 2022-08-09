@@ -35,6 +35,7 @@ Source: https://docs.osmosis.zone/
 | [Develop > RELAYING ](https://docs.osmosis.zone/developing/relaying/#ibc-channels-for-osmosis)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:--Penyampaian)     |
 | [Develop > Asset Info](https://docs.osmosis.zone/developing/assets/asset-info.html)     | Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Info-Aset)     |
 | [Develop > Basic Key Management](https://docs.osmosis.zone/developing/keys/keys-cli.html#create-a-new-key)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Asas-Pengurusan-Kunci)     |
+| [Develop > Osmosis Frontend](https://docs.osmosis.zone/developing/guides/structure/transaction.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Panduan)     |
 | [Develop > Guides](https://docs.osmosis.zone/developing/guides/structure/transaction.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Panduan)     |
 | [Develop > Performance & Profiling](https://docs.osmosis.zone/developing/performance/main.html#profiling-with-pprof) | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Prestasi-dan-Pemprofilan)     |
 | [~~Developer Home > Osmosis Web Interface~~](https://docs.osmosis.zone/developing/web-dev-guide.html#install-global-dependencies)    | REMOVED     | -|

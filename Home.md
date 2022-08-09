@@ -29,11 +29,9 @@ Source: https://docs.osmosis.zone/
 | [Develop > Building Dapps](https://docs.osmosis.zone/developing/dapps/get_started/)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembagunan-:-Membina-DApp)    |
 | [Develop > Tools](https://docs.osmosis.zone/developing/tools/localosmosis.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Alat)    |
 | [Develop > Osmosis Core](https://docs.osmosis.zone/developing/osmosis-core/)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Teras-Osmosis)    |
-| [Develop > Networks](https://docs.osmosis.zone/developing/network/public-endpoints.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Jaringan)    |
-| [~~Develop > OSMOSIS DAEMON~~](https://docs.osmosis.zone/developing/cli/install.html)      | REMOVED          | -     |
-| [~~Develop > MODULES~~ ](https://docs.osmosis.zone/developing/modules/)     | REMOVED          | -     |
-| [Develop > RELAYING ](https://docs.osmosis.zone/developing/relaying/#ibc-channels-for-osmosis)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:--Penyampaian)     |
 | [ERROR IN WIKI STRUCTURE](https://docs-osmosis-zone.translate.goog/overview/wallets/keplr/import-ledger-account.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=op,wapp)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Import-akaun-Lejar)     |
+| [Develop > Networks](https://docs.osmosis.zone/developing/network/public-endpoints.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Jaringan)    |
+| [Develop > RELAYING ](https://docs.osmosis.zone/developing/relaying/#ibc-channels-for-osmosis)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:--Penyampaian)     |
 | [Develop > Asset Info](https://docs.osmosis.zone/developing/assets/asset-info.html)     | Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Info-Aset)     |
 | [Develop > Basic Key Management](https://docs.osmosis.zone/developing/keys/keys-cli.html#create-a-new-key)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Asas-Pengurusan-Kunci)     |
 | [Develop > Osmosis Frontend](https://docs.osmosis.zone/developing/guides/structure/transaction.html)    | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-Panduan)     |

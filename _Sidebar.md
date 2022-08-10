@@ -3,3 +3,6 @@
 * Utama
 * Sejarah Perubahan
 * Osmosis Yang Hebat
+* Infrastruktur
+* Mengesahkan
+* Integrasi

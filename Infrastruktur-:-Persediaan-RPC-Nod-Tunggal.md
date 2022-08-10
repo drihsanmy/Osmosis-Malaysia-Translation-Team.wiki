@@ -68,4 +68,4 @@ tail -f /var/log/cloud-init-output.log
 7. Main-main dengan nod osmosis anda!
 [#](https://docs-osmosis-zone.translate.goog/infra/do/single-rpc.html?_x_tr_sl=auto&_x_tr_tl=ms&_x_tr_hl=en-US&_x_tr_pto=wapp#get-started-in-digitalocean)
 
-Dapatkan kredit $100 selama 60 hari melalui pautan [kami](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://www.digitalocean.com/?refcode%3Df6e2bb0e0af7%26utm_campaign%3DReferral_Invite%26utm_medium%3DReferral_Program%26utm_source%3Dbadge) kami
+Dapatkan kredit $100 selama 60 hari melalui pautan [kami](https://translate.google.com/website?sl=auto&tl=ms&hl=en-US&client=webapp&u=https://www.digitalocean.com/?refcode%3Df6e2bb0e0af7%26utm_campaign%3DReferral_Invite%26utm_medium%3DReferral_Program%26utm_source%3Dbadge) .

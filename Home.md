@@ -48,7 +48,7 @@ Source: https://docs.osmosis.zone/
 | [Develop > Osmosis Frontend](https://docs.osmosis.zone/developing/web-dev-guide.html#development)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Papar-Hadapan-Osmosis)     |
 | [Develop > Guides](https://docs.osmosis.zone/developing/guides/structure/transaction.html)    | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Panduan)     |
 | [Infrastructure ](https://docs.osmosis.zone/infra/)    | Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Infrastruktur)  |
-| [Infrastructure > Single Node RPC setup ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
+| [Infrastructure > Single Node RPC setup ](https://docs.osmosis.zone/infra/do/single-rpc.html)    | Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Infrastruktur-:-Persediaan-RPC-Nod-Tunggal)  |
 | [Infrastructure > Single Node RPC setup with floating IP ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
 | [Infrastructure > Single Node RPC setup with monitor alerts ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |
 | [Infrastructure > Load Balanced RPC setup ](https://docs.osmosis.zone/infra/)    | Not Done    | [Link ](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/)  |

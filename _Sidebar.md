@@ -10,7 +10,11 @@
 * Jom Mulakan > Aplikasi AMM Osmosis
     * Ketahui Lebih Lanjut
 * Dompet
+    * Buat Dompet Keplr
+    * Import Akaun Keplr
+    * Import Akaun Lejar
 * Pembangunan
+    * 
 * Infrastruktur
 * Mengesahkan
 * Integrasi

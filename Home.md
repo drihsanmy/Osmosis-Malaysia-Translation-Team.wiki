@@ -27,7 +27,7 @@ Source: https://docs.osmosis.zone/
 | [Develop > Get Started](https://docs.osmosis.zone/developing/)     | Done    | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:--Pembangunan-Rantaian)    |
 | [Develop > Building Dapps](https://docs.osmosis.zone/developing/dapps/get_started/)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembagunan-:-Membina-DApp)    |
 | [Develop > Tools](https://docs.osmosis.zone/developing/tools/localosmosis.html)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Alat)    |
-| [Develop > Osmosis Core](https://docs.osmosis.zone/developing/osmosis-core/)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Teras-Osmosis)    |
+| [Develop > Osmosis Core](https://docs.osmosis.zone/developing/osmosis-core/)     | Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Teras-Osmosis)    |
 | [Develop > Osmosis Core > Build & Test](https://docs.osmosis.zone/developing/osmosis-core/)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Teras-Osmosis)    |
 | [Develop > Osmosis Core > Osmosis IDE Setup](https://docs.osmosis.zone/developing/osmosis-core/)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Teras-Osmosis)    |
 | [Develop > Osmosis Core > Performance & Profiling](https://docs.osmosis.zone/developing/osmosis-core/)     | Not Done     | [Link](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Pembangunan-:-Teras-Osmosis)    |

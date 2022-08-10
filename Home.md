@@ -1,6 +1,8 @@
 # Osmosis Zone Docs Translation Scheme
 ###### tags: `osmosismy`
 
+**# WARNING : THIS TRANSLATION IS STILL RAW. WORK IS STILL IN PROGRESS**
+
 This wiki was initiated by [KingCrypto](https://web.kingcrypto.one/p/about-me.html) from [Osmosis Malaysia](https://osmosismalaysia.com/), [Sekolah Kripto](https://info.sekolahkripto.org/p/about-us.html). In this document, you can find the parts to translated docs, the status of the translation and the relevant links for the Malay language. Credit to the Osmosis Turkish team for the translation [template.](https://hackmd.io/HZivwwNGRS2vCR21_-zYFA)
 
 

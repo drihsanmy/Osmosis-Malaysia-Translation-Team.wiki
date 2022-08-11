@@ -1,6 +1,6 @@
 **Dokumentasi Osmosis Malaysia**
 
-* Utama
+* [Utama](https://github.com/drihsanmy/Osmosis-Malaysia-Translation-Team/wiki/Rumah)
 * Sejarah Perubahan
 * Osmosis Yang Hebat
 * Pengenalan
